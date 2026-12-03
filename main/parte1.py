@@ -257,13 +257,14 @@ def main():
     N = 10
     max_epoch = 1000
     tol = 100
-    epsilon = 0.1
+    epsilon = 1.0
     sigma = 0.5
     show_steps = False
     showPlot = False
     R = 100
     todas_rodadas = []
 
+    np.random.seed(42)
     print('Hill Climbing')
     modas_hill_climbing = []
     for i, (f, min, max, maximizar) in enumerate(PROBLEMAS):
@@ -280,6 +281,7 @@ def main():
         modas_hill_climbing.append(moda)
         print(f'  funcao{i+1}: moda = {moda:.4f} ({f_arredondados.count(moda)}/{R} rodadas)')
 
+    np.random.seed(42)
     print('Busca Local Aleatória')
     modas_busca_local = []
     for i, (f, min, max, maximizar) in enumerate(PROBLEMAS):
@@ -296,6 +298,7 @@ def main():
         modas_busca_local.append(moda)
         print(f'  funcao{i+1}: moda = {moda:.4f} ({f_arredondados.count(moda)}/{R} rodadas)')
 
+    np.random.seed(42)
     print('Busca Global Aleatória')
     modas_busca_global = []
     for i, (f, min, max, maximizar) in enumerate(PROBLEMAS):
