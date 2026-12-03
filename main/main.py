@@ -30,17 +30,18 @@ PROBLEMAS = [
     (funcao6, [-1, -1], [3, 3], True),
 ]
 
-def hill_climbing(f, min, max, maximizar, N, epsilon, max_epoch, tol, show_steps=False):
+def hill_climbing(f, min, max, maximizar, N, epsilon, max_epoch, tol, show_steps=False, showPlot=True):
     min, max = np.array(min, dtype=float), np.array(max, dtype=float)
 
-    fig = plt.figure()
-    x1 = np.linspace(min[0], max[0], 50)
-    x2 = np.linspace(min[1], max[1], 50)
-    X, Y = np.meshgrid(x1, x2)
-    Z = f(X, Y)
-    ax = fig.add_subplot(projection='3d')
-    ax.computed_zorder = False
-    ax.plot_surface(X, Y, Z, cmap='viridis', edgecolor='k', linewidth=0.2, alpha=0.6, zorder=1)
+    if showPlot:
+        fig = plt.figure()
+        x1 = np.linspace(min[0], max[0], 50)
+        x2 = np.linspace(min[1], max[1], 50)
+        X, Y = np.meshgrid(x1, x2)
+        Z = f(X, Y)
+        ax = fig.add_subplot(projection='3d')
+        ax.computed_zorder = False
+        ax.plot_surface(X, Y, Z, cmap='viridis', edgecolor='k', linewidth=0.2, alpha=0.6, zorder=1)
 
     # começa no limite inferior do domínio
     x_best = min.copy()
@@ -73,7 +74,7 @@ def hill_climbing(f, min, max, maximizar, N, epsilon, max_epoch, tol, show_steps
             if qtd_epocas_sem_melhoria >= tol:
                 break
 
-        if show_steps:
+        if showPlot and show_steps:
             if pontos is not None:
                 pontos.remove()
             pontos = ax.scatter(candidatos[:,0], candidatos[:,1], f(candidatos[:,0], candidatos[:,1]),
@@ -81,24 +82,26 @@ def hill_climbing(f, min, max, maximizar, N, epsilon, max_epoch, tol, show_steps
             ax.set_title(f'Hill Climbing | Época {i+1}/{max_epoch} | f_best = {f_best:.4f}')
             plt.pause(0.01)
 
-    caminho = np.array(caminho)
-    ax.plot(caminho[:,0], caminho[:,1], f(caminho[:,0], caminho[:,1]), color='blue', linewidth=2, marker='o', markersize=2, zorder=10)
-    ax.scatter(x_best[0], x_best[1], f_best, color='red', s=40, edgecolor='k', depthshade=False, zorder=10)
-    ax.set_title(f'Hill Climbing | f_best = {f_best:.4f}')
+    if showPlot:
+        caminho = np.array(caminho)
+        ax.plot(caminho[:,0], caminho[:,1], f(caminho[:,0], caminho[:,1]), color='blue', linewidth=2, marker='o', markersize=2, zorder=10)
+        ax.scatter(x_best[0], x_best[1], f_best, color='red', s=40, edgecolor='k', depthshade=False, zorder=10)
+        ax.set_title(f'Hill Climbing | f_best = {f_best:.4f}')
 
     return x_best, f_best
 
-def busca_aleatoria_local(f, min, max, maximizar, N, sigma, max_epoch, tol, show_steps=False):
+def busca_aleatoria_local(f, min, max, maximizar, N, sigma, max_epoch, tol, show_steps=False, showPlot=True):
     min, max = np.array(min, dtype=float), np.array(max, dtype=float)
 
-    fig = plt.figure()
-    x1 = np.linspace(min[0], max[0], 50)
-    x2 = np.linspace(min[1], max[1], 50)
-    X, Y = np.meshgrid(x1, x2)
-    Z = f(X, Y)
-    ax = fig.add_subplot(projection='3d')
-    ax.computed_zorder = False
-    ax.plot_surface(X, Y, Z, cmap='viridis', edgecolor='k', linewidth=0.2, alpha=0.6, zorder=1)
+    if showPlot:
+        fig = plt.figure()
+        x1 = np.linspace(min[0], max[0], 50)
+        x2 = np.linspace(min[1], max[1], 50)
+        X, Y = np.meshgrid(x1, x2)
+        Z = f(X, Y)
+        ax = fig.add_subplot(projection='3d')
+        ax.computed_zorder = False
+        ax.plot_surface(X, Y, Z, cmap='viridis', edgecolor='k', linewidth=0.2, alpha=0.6, zorder=1)
 
     x_best = np.random.uniform(min, max)
     f_best = f(x_best[0], x_best[1])
@@ -132,7 +135,7 @@ def busca_aleatoria_local(f, min, max, maximizar, N, sigma, max_epoch, tol, show
             if qtd_epocas_sem_melhoria >= tol:
                 break
 
-        if show_steps:
+        if showPlot and show_steps:
             if pontos is not None:
                 pontos.remove()
             pontos = ax.scatter(candidatos[:,0], candidatos[:,1], f(candidatos[:,0], candidatos[:,1]),
@@ -140,24 +143,26 @@ def busca_aleatoria_local(f, min, max, maximizar, N, sigma, max_epoch, tol, show
             ax.set_title(f'LRS | Época {i+1}/{max_epoch} | f_best = {f_best:.4f}')
             plt.pause(0.01)
 
-    caminho = np.array(caminho)
-    ax.plot(caminho[:,0], caminho[:,1], f(caminho[:,0], caminho[:,1]), color='blue', linewidth=2, marker='o', markersize=2, zorder=10)
-    ax.scatter(x_best[0], x_best[1], f_best, color='red', s=40, edgecolor='k', depthshade=False, zorder=10)
-    ax.set_title(f'LRS | f_best = {f_best:.4f}')
+    if showPlot:
+        caminho = np.array(caminho)
+        ax.plot(caminho[:,0], caminho[:,1], f(caminho[:,0], caminho[:,1]), color='blue', linewidth=2, marker='o', markersize=2, zorder=10)
+        ax.scatter(x_best[0], x_best[1], f_best, color='red', s=40, edgecolor='k', depthshade=False, zorder=10)
+        ax.set_title(f'LRS | f_best = {f_best:.4f}')
 
     return x_best, f_best
 
-def busca_aleatoria_global(f, min, max, maximizar, N, max_epoch, tol, show_steps=False):
+def busca_aleatoria_global(f, min, max, maximizar, N, max_epoch, tol, show_steps=False, showPlot=True):
     min, max = np.array(min, dtype=float), np.array(max, dtype=float)
 
-    fig = plt.figure()
-    x1 = np.linspace(min[0], max[0], 50)
-    x2 = np.linspace(min[1], max[1], 50)
-    X, Y = np.meshgrid(x1, x2)
-    Z = f(X, Y)
-    ax = fig.add_subplot(projection='3d')
-    ax.computed_zorder = False
-    ax.plot_surface(X, Y, Z, cmap='viridis', edgecolor='k', linewidth=0.2, alpha=0.6, zorder=1)
+    if showPlot:
+        fig = plt.figure()
+        x1 = np.linspace(min[0], max[0], 50)
+        x2 = np.linspace(min[1], max[1], 50)
+        X, Y = np.meshgrid(x1, x2)
+        Z = f(X, Y)
+        ax = fig.add_subplot(projection='3d')
+        ax.computed_zorder = False
+        ax.plot_surface(X, Y, Z, cmap='viridis', edgecolor='k', linewidth=0.2, alpha=0.6, zorder=1)
 
     x_best = np.random.uniform(min, max)
     f_best = f(x_best[0], x_best[1])
@@ -189,7 +194,7 @@ def busca_aleatoria_global(f, min, max, maximizar, N, max_epoch, tol, show_steps
             if qtd_epocas_sem_melhoria >= tol:
                 break
 
-        if show_steps:
+        if showPlot and show_steps:
             if pontos is not None:
                 pontos.remove()
             pontos = ax.scatter(candidatos[:,0], candidatos[:,1], f(candidatos[:,0], candidatos[:,1]),
@@ -197,10 +202,11 @@ def busca_aleatoria_global(f, min, max, maximizar, N, max_epoch, tol, show_steps
             ax.set_title(f'GRS | Época {i+1}/{max_epoch} | f_best = {f_best:.4f}')
             plt.pause(0.01)
 
-    caminho = np.array(caminho)
-    ax.plot(caminho[:,0], caminho[:,1], f(caminho[:,0], caminho[:,1]), color='blue', linewidth=2, marker='o', markersize=2, zorder=10)
-    ax.scatter(x_best[0], x_best[1], f_best, color='red', s=40, edgecolor='k', depthshade=False, zorder=10)
-    ax.set_title(f'GRS | f_best = {f_best:.4f}')
+    if showPlot:
+        caminho = np.array(caminho)
+        ax.plot(caminho[:,0], caminho[:,1], f(caminho[:,0], caminho[:,1]), color='blue', linewidth=2, marker='o', markersize=2, zorder=10)
+        ax.scatter(x_best[0], x_best[1], f_best, color='red', s=40, edgecolor='k', depthshade=False, zorder=10)
+        ax.set_title(f'GRS | f_best = {f_best:.4f}')
 
     return x_best, f_best
 
@@ -209,9 +215,9 @@ def main():
     max_epoch = 1000
     tol = 100
     f, min, max, maximizar = PROBLEMAS[0]
-    print('LRS:', busca_aleatoria_local(f, min, max, maximizar, N, 0.5, max_epoch, tol, False))
-    print('GRS:', busca_aleatoria_global(f, min, max, maximizar, N, max_epoch, tol, False))
-    print('HC: ', hill_climbing(f, min, max, maximizar, N, 0.1, max_epoch, tol, False))
+    print('LRS:', busca_aleatoria_local(f, min, max, maximizar, N, 0.5, max_epoch, tol, False, True))
+    print('GRS:', busca_aleatoria_global(f, min, max, maximizar, N, max_epoch, tol, False, True))
+    print('HC: ', hill_climbing(f, min, max, maximizar, N, 0.1, max_epoch, tol, False, True))
     plt.show()
 
 if __name__ == '__main__':
