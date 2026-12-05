@@ -3,10 +3,6 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 
-# ==========================================
-# 1. CONFIGURAÇÕES DO ALGORITMO
-# ==========================================
-
 ARQUIVO = "C:/Users/USER/Downloads/Busca-e-Otimizacao-Meta-heuristica/docs/CaixeiroGruposGA.csv"
 
 TAMANHO_POPULACAO = 100
@@ -23,20 +19,12 @@ SEMENTE = 42
 np.random.seed(SEMENTE)
 
 
-# ==========================================
-# 2. LEITURA DOS DADOS
-# ==========================================
-
 def carregar_dados():
     dados = np.loadtxt(ARQUIVO, delimiter=",")
 
     coordenadas = dados[:, :3]
     regioes = dados[:, 3].astype(int)
-
-    # Identifica o ponto de origem (região 0)
     origem = coordenadas[regioes == 0]
-
-    # Identifica os pontos que devem ser visitados
     pontos = coordenadas[regioes != 0]
 
     if len(origem) != 1:
@@ -45,7 +33,6 @@ def carregar_dados():
     if len(pontos) != 160:
         raise ValueError("Era esperado encontrar 160 pontos.")
 
-    # Confere se existem 40 pontos em cada região
     for regiao in range(1, 5):
         quantidade = np.sum(regioes == regiao)
 
@@ -58,12 +45,7 @@ def carregar_dados():
     return origem[0], pontos
 
 
-# ==========================================
-# 3. MATRIZ DE DISTÂNCIAS
-# ==========================================
-
 def calcular_matriz_distancias(origem, pontos):
-    # A origem fica na posição zero da matriz
     todos_pontos = np.vstack([origem, pontos])
 
     diferencas = (
@@ -76,83 +58,51 @@ def calcular_matriz_distancias(origem, pontos):
     return distancias
 
 
-# ==========================================
-# 4. FUNÇÃO OBJETIVO
-# ==========================================
-
 def calcular_custo(rota, distancias):
-    # Soma a distância da origem até o primeiro ponto
     custo = distancias[0, rota[0] + 1]
 
-    # Soma as distâncias entre os pontos da rota
     for i in range(len(rota) - 1):
         custo += distancias[rota[i] + 1, rota[i + 1] + 1]
 
-    # Soma a distância do último ponto de volta à origem
     custo += distancias[rota[-1] + 1, 0]
 
     return custo
 
 
-# ==========================================
-# 5. POPULAÇÃO INICIAL
-# ==========================================
-
 def criar_populacao(numero_individuos, numero_pontos):
     populacao = []
 
     for _ in range(numero_individuos):
-        # Cada indivíduo é uma permutação dos pontos
         individuo = np.random.permutation(numero_pontos)
 
         populacao.append(individuo)
 
     return populacao
 
-
-# ==========================================
-# 6. SELEÇÃO POR TORNEIO
-# ==========================================
-
 def selecao_torneio(populacao, custos):
-    # Escolhe aleatoriamente indivíduos para o torneio
     participantes = np.random.choice(
         len(populacao),
         TAMANHO_TORNEIO,
         replace=False
     )
 
-    # O vencedor é aquele que possui o menor custo
     vencedor = participantes[np.argmin(custos[participantes])]
 
     return populacao[vencedor].copy()
 
 
-# ==========================================
-# 7. CRUZAMENTO DE DOIS PONTOS
-# ==========================================
-
 def cruzamento(pai1, pai2):
     tamanho = len(pai1)
 
-    # Escolhe dois pontos de corte
     corte1, corte2 = sorted(
         np.random.choice(tamanho, 2, replace=False)
     )
 
     def gerar_filho(p1, p2):
         filho = np.full(tamanho, -1)
-
-        # Copia o segmento selecionado do primeiro pai
         filho[corte1:corte2 + 1] = p1[corte1:corte2 + 1]
-
-        # Genes já utilizados no segmento
         utilizados = set(filho[corte1:corte2 + 1])
-
-        # Percorre o segundo pai a partir do segundo corte
         genes = list(p2[corte2 + 1:]) + list(p2[:corte2 + 1])
-
-        # Posições disponíveis no filho, também de forma circular
         posicoes = (
             list(range(corte2 + 1, tamanho))
             + list(range(0, corte1))
@@ -176,31 +126,19 @@ def cruzamento(pai1, pai2):
 
     return filho1, filho2
 
-
-# ==========================================
-# 8. MUTAÇÃO POR TROCA
-# ==========================================
-
 def mutacao(individuo):
     if np.random.random() < TAXA_MUTACAO:
 
-        # Escolhe duas posições diferentes
         pos1, pos2 = np.random.choice(
             len(individuo), 2, replace=False
         )
 
-        # Troca os genes dessas posições
         individuo[pos1], individuo[pos2] = (
             individuo[pos2],
             individuo[pos1]
         )
 
     return individuo
-
-
-# ==========================================
-# 9. ALGORITMO GENÉTICO
-# ==========================================
 
 def algoritmo_genetico(distancias):
 
@@ -221,13 +159,11 @@ def algoritmo_genetico(distancias):
 
     for geracao in range(MAX_GERACOES):
 
-        # Calcula o custo de todos os indivíduos
         custos = np.array([
             calcular_custo(individuo, distancias)
             for individuo in populacao
         ])
 
-        # Identifica o melhor indivíduo da geração
         indice_melhor = np.argmin(custos)
 
         if custos[indice_melhor] < melhor_custo:
@@ -239,10 +175,8 @@ def algoritmo_genetico(distancias):
 
         geracao_final = geracao + 1
 
-        # Cria a próxima geração
         nova_populacao = []
 
-        # Elitismo: preserva os melhores indivíduos
         if ELITISMO:
             melhores_indices = np.argsort(custos)[:NUM_ELITES]
 
@@ -251,7 +185,6 @@ def algoritmo_genetico(distancias):
                     populacao[indice].copy()
                 )
 
-        # Gera novos indivíduos até completar a população
         while len(nova_populacao) < TAMANHO_POPULACAO:
 
             pai1 = selecao_torneio(populacao, custos)
@@ -284,15 +217,10 @@ def algoritmo_genetico(distancias):
     )
 
 
-# ==========================================
-# 10. VISUALIZAÇÃO DA ROTA
-# ==========================================
-
 def mostrar_rota(origem, pontos, rota):
     fig = plt.figure(figsize=(10, 8))
     ax = fig.add_subplot(111, projection="3d")
 
-    # Exibe os pontos de cada região
     ax.scatter(
         pontos[:, 0],
         pontos[:, 1],
@@ -302,7 +230,6 @@ def mostrar_rota(origem, pontos, rota):
         s=25
     )
 
-    # Exibe a origem
     ax.scatter(
         origem[0],
         origem[1],
@@ -313,17 +240,14 @@ def mostrar_rota(origem, pontos, rota):
         label="Origem"
     )
 
-    # Organiza os pontos na ordem da rota
     caminho = pontos[rota]
 
-    # Adiciona a origem no início e no final
     caminho_completo = np.vstack([
         origem,
         caminho,
         origem
     ])
 
-    # Desenha o percurso
     ax.plot(
         caminho_completo[:, 0],
         caminho_completo[:, 1],
@@ -342,10 +266,6 @@ def mostrar_rota(origem, pontos, rota):
     plt.show()
 
 
-# ==========================================
-# 11. GRÁFICO DE CONVERGÊNCIA
-# ==========================================
-
 def mostrar_convergencia(melhor, medio):
     plt.figure(figsize=(10, 5))
 
@@ -361,10 +281,6 @@ def mostrar_convergencia(melhor, medio):
     plt.tight_layout()
     plt.show()
 
-
-# ==========================================
-# 12. EXECUÇÃO PRINCIPAL
-# ==========================================
 
 if __name__ == "__main__":
 
@@ -395,7 +311,6 @@ if __name__ == "__main__":
     print("\nMelhor rota:")
     print(melhor_rota)
 
-    # Verifica se todos os pontos aparecem exatamente uma vez
     print(
         "\nRota válida:",
         len(np.unique(melhor_rota)) == len(pontos)

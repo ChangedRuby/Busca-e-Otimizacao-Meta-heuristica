@@ -4,10 +4,6 @@ import matplotlib.pyplot as plt
 import time
 
 
-# ==========================================
-# CONFIGURACOES GERAIS
-# ==========================================
-
 N = 50
 
 LIMITE_INFERIOR = -5.12
@@ -20,9 +16,6 @@ TAMANHOS_POPULACAO = [20, 50, 100, 200]
 SEMENTE = 42
 
 
-# ==========================================
-# FUNCAO OBJETIVO
-# ==========================================
 
 def funcao_objetivo(x):
     return 10 * N + np.sum(
@@ -30,9 +23,6 @@ def funcao_objetivo(x):
     )
 
 
-# ==========================================
-# ALGORITMO GENETICO NAO CANONICO
-# ==========================================
 
 def criar_individuo():
     return np.random.uniform(
@@ -53,8 +43,6 @@ def selecao_torneio(populacao, custos, tamanho=3):
 
     return populacao[melhor].copy()
 
-
-# Cruzamento SBX (Simulated Binary Crossover)
 def cruzamento_sbx(pai1, pai2, eta=1):
 
     filho1 = np.zeros(N)
@@ -89,8 +77,6 @@ def cruzamento_sbx(pai1, pai2, eta=1):
 
     return filho1, filho2
 
-
-# Mutacao gaussiana
 def mutacao_gaussiana(individuo):
 
     probabilidade = 1 / N
@@ -116,7 +102,6 @@ def algoritmo_genetico(tamanho_populacao):
 
     inicio = time.time()
 
-    # Criacao da populacao inicial
     populacao = np.array([
         criar_individuo()
         for _ in range(tamanho_populacao)
@@ -137,7 +122,6 @@ def algoritmo_genetico(tamanho_populacao):
     historico = [melhor_custo]
     pontos_historico = [avaliacoes]
 
-    # Algoritmo genetico de estado estacionario
     while avaliacoes < MAX_AVALIACOES:
 
         pai1 = selecao_torneio(populacao, custos)
@@ -158,7 +142,6 @@ def algoritmo_genetico(tamanho_populacao):
             custo_filho = funcao_objetivo(filho)
             avaliacoes += 1
 
-            # Substitui o pior individuo se o filho for melhor
             pior = np.argmax(custos)
 
             if custo_filho < custos[pior]:
@@ -166,7 +149,6 @@ def algoritmo_genetico(tamanho_populacao):
                 populacao[pior] = filho
                 custos[pior] = custo_filho
 
-            # Atualiza a melhor solucao
             melhor_atual = np.argmin(custos)
 
             if custos[melhor_atual] < melhor_custo:
@@ -191,9 +173,6 @@ def algoritmo_genetico(tamanho_populacao):
     )
 
 
-# ==========================================
-# SIMULATED ANNEALING
-# ==========================================
 
 def simulated_annealing():
 
@@ -218,7 +197,6 @@ def simulated_annealing():
 
         candidato = atual.copy()
 
-        # Altera apenas uma variavel por vez
         indice = np.random.randint(N)
 
         candidato[indice] += np.random.normal(
@@ -268,9 +246,6 @@ def simulated_annealing():
     )
 
 
-# ==========================================
-# EXECUCAO E COMPARACAO
-# ==========================================
 
 if __name__ == "__main__":
 
@@ -302,9 +277,7 @@ if __name__ == "__main__":
     print(f"Melhor valor: {resultado_sa[1]:.8f}")
     print(f"Tempo: {resultado_sa[2]:.4f} segundos")
 
-    # ======================================
-    # RESULTADOS FINAIS
-    # ======================================
+
 
     print("\n===== RESUMO DOS RESULTADOS =====")
 
@@ -314,9 +287,6 @@ if __name__ == "__main__":
         print(f"Melhor valor: {resultado[1]:.8f}")
         print(f"Tempo: {resultado[2]:.4f} segundos")
 
-    # ======================================
-    # GRAFICO DE CONVERGENCIA
-    # ======================================
 
     plt.figure(figsize=(12, 6))
 
@@ -338,9 +308,6 @@ if __name__ == "__main__":
     plt.savefig("comparacao_convergencia.png")
     plt.show()
 
-    # ======================================
-    # GRAFICO DE TEMPO
-    # ======================================
 
     nomes = list(resultados.keys())
 
