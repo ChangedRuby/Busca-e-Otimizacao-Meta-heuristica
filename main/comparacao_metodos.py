@@ -13,11 +13,12 @@ MAX_AVALIACOES = 30000
 
 TAMANHOS_POPULACAO = [20, 50, 100, 200]
 
-SEMENTE = 42
+SEED = 42
 
 
 
 def funcao_objetivo(x):
+    
     return 10 * N + np.sum(
         x ** 2 - 10 * np.cos(np.pi * x)
     )
@@ -249,7 +250,7 @@ def simulated_annealing():
 
 if __name__ == "__main__":
 
-    np.random.seed(SEMENTE)
+    np.random.seed(SEED)
 
     resultados = {}
 
@@ -261,6 +262,8 @@ if __name__ == "__main__":
             f"\nExecutando com populacao de {tamanho} individuos..."
         )
 
+      
+        np.random.seed(SEED)
         resultado = algoritmo_genetico(tamanho)
 
         resultados[f"AG - População {tamanho}"] = resultado
@@ -270,6 +273,8 @@ if __name__ == "__main__":
 
     print("\n===== SIMULATED ANNEALING =====")
 
+   
+    np.random.seed(SEED)
     resultado_sa = simulated_annealing()
 
     resultados["Simulated Annealing"] = resultado_sa
