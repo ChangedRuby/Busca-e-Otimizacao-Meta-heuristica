@@ -4,7 +4,7 @@ from pathlib import Path
 from collections import Counter
 
 
-ARQUIVO = "C:/Users/USER/Downloads/Busca-e-Otimizacao-Meta-heuristica/docs/CaixeiroGruposGA.csv"
+ARQUIVO = Path(__file__).resolve().parent.parent / "docs" / "CaixeiroGruposGA.csv"
 
 TAMANHO_POPULACAO = 100
 MAX_GERACOES = 1000
