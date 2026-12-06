@@ -1,0 +1,1801 @@
+Algoritmo,Funcao,Rodada,f_best
+Hill Climbing,funcao1,1,0.0001
+Hill Climbing,funcao1,2,0.0000
+Hill Climbing,funcao1,3,0.0005
+Hill Climbing,funcao1,4,0.0010
+Hill Climbing,funcao1,5,0.0005
+Hill Climbing,funcao1,6,0.0005
+Hill Climbing,funcao1,7,0.0011
+Hill Climbing,funcao1,8,0.0046
+Hill Climbing,funcao1,9,0.0004
+Hill Climbing,funcao1,10,0.0019
+Hill Climbing,funcao1,11,0.0008
+Hill Climbing,funcao1,12,0.0004
+Hill Climbing,funcao1,13,0.0020
+Hill Climbing,funcao1,14,0.0016
+Hill Climbing,funcao1,15,0.0002
+Hill Climbing,funcao1,16,0.0021
+Hill Climbing,funcao1,17,0.0007
+Hill Climbing,funcao1,18,0.0002
+Hill Climbing,funcao1,19,0.0005
+Hill Climbing,funcao1,20,0.0008
+Hill Climbing,funcao1,21,0.0008
+Hill Climbing,funcao1,22,0.0010
+Hill Climbing,funcao1,23,0.0005
+Hill Climbing,funcao1,24,0.0001
+Hill Climbing,funcao1,25,0.0002
+Hill Climbing,funcao1,26,0.0001
+Hill Climbing,funcao1,27,0.0016
+Hill Climbing,funcao1,28,0.0032
+Hill Climbing,funcao1,29,0.0004
+Hill Climbing,funcao1,30,0.0003
+Hill Climbing,funcao1,31,0.0006
+Hill Climbing,funcao1,32,0.0019
+Hill Climbing,funcao1,33,0.0022
+Hill Climbing,funcao1,34,0.0011
+Hill Climbing,funcao1,35,0.0003
+Hill Climbing,funcao1,36,0.0005
+Hill Climbing,funcao1,37,0.0011
+Hill Climbing,funcao1,38,0.0002
+Hill Climbing,funcao1,39,0.0020
+Hill Climbing,funcao1,40,0.0001
+Hill Climbing,funcao1,41,0.0001
+Hill Climbing,funcao1,42,0.0001
+Hill Climbing,funcao1,43,0.0007
+Hill Climbing,funcao1,44,0.0004
+Hill Climbing,funcao1,45,0.0009
+Hill Climbing,funcao1,46,0.0008
+Hill Climbing,funcao1,47,0.0018
+Hill Climbing,funcao1,48,0.0002
+Hill Climbing,funcao1,49,0.0010
+Hill Climbing,funcao1,50,0.0031
+Hill Climbing,funcao1,51,0.0002
+Hill Climbing,funcao1,52,0.0032
+Hill Climbing,funcao1,53,0.0008
+Hill Climbing,funcao1,54,0.0010
+Hill Climbing,funcao1,55,0.0000
+Hill Climbing,funcao1,56,0.0039
+Hill Climbing,funcao1,57,0.0009
+Hill Climbing,funcao1,58,0.0006
+Hill Climbing,funcao1,59,0.0015
+Hill Climbing,funcao1,60,0.0005
+Hill Climbing,funcao1,61,0.0002
+Hill Climbing,funcao1,62,0.0003
+Hill Climbing,funcao1,63,0.0048
+Hill Climbing,funcao1,64,0.0010
+Hill Climbing,funcao1,65,0.0025
+Hill Climbing,funcao1,66,0.0002
+Hill Climbing,funcao1,67,0.0001
+Hill Climbing,funcao1,68,0.0004
+Hill Climbing,funcao1,69,0.0011
+Hill Climbing,funcao1,70,0.0013
+Hill Climbing,funcao1,71,0.0011
+Hill Climbing,funcao1,72,0.0000
+Hill Climbing,funcao1,73,0.0005
+Hill Climbing,funcao1,74,0.0018
+Hill Climbing,funcao1,75,0.0005
+Hill Climbing,funcao1,76,0.0011
+Hill Climbing,funcao1,77,0.0006
+Hill Climbing,funcao1,78,0.0006
+Hill Climbing,funcao1,79,0.0008
+Hill Climbing,funcao1,80,0.0002
+Hill Climbing,funcao1,81,0.0016
+Hill Climbing,funcao1,82,0.0000
+Hill Climbing,funcao1,83,0.0007
+Hill Climbing,funcao1,84,0.0001
+Hill Climbing,funcao1,85,0.0011
+Hill Climbing,funcao1,86,0.0001
+Hill Climbing,funcao1,87,0.0001
+Hill Climbing,funcao1,88,0.0013
+Hill Climbing,funcao1,89,0.0009
+Hill Climbing,funcao1,90,0.0010
+Hill Climbing,funcao1,91,0.0007
+Hill Climbing,funcao1,92,0.0001
+Hill Climbing,funcao1,93,0.0008
+Hill Climbing,funcao1,94,0.0000
+Hill Climbing,funcao1,95,0.0002
+Hill Climbing,funcao1,96,0.0014
+Hill Climbing,funcao1,97,0.0001
+Hill Climbing,funcao1,98,0.0004
+Hill Climbing,funcao1,99,0.0002
+Hill Climbing,funcao1,100,0.0004
+Hill Climbing,funcao2,1,1.0042
+Hill Climbing,funcao2,2,1.0052
+Hill Climbing,funcao2,3,1.0063
+Hill Climbing,funcao2,4,1.0063
+Hill Climbing,funcao2,5,1.0061
+Hill Climbing,funcao2,6,1.0061
+Hill Climbing,funcao2,7,1.0060
+Hill Climbing,funcao2,8,1.0061
+Hill Climbing,funcao2,9,1.0041
+Hill Climbing,funcao2,10,1.0050
+Hill Climbing,funcao2,11,1.0062
+Hill Climbing,funcao2,12,1.0046
+Hill Climbing,funcao2,13,1.0060
+Hill Climbing,funcao2,14,1.0059
+Hill Climbing,funcao2,15,2.0025
+Hill Climbing,funcao2,16,1.0063
+Hill Climbing,funcao2,17,1.0056
+Hill Climbing,funcao2,18,1.0060
+Hill Climbing,funcao2,19,1.0056
+Hill Climbing,funcao2,20,1.0061
+Hill Climbing,funcao2,21,1.0063
+Hill Climbing,funcao2,22,1.0062
+Hill Climbing,funcao2,23,1.0064
+Hill Climbing,funcao2,24,1.0053
+Hill Climbing,funcao2,25,1.0048
+Hill Climbing,funcao2,26,1.0061
+Hill Climbing,funcao2,27,2.0003
+Hill Climbing,funcao2,28,1.0052
+Hill Climbing,funcao2,29,1.0056
+Hill Climbing,funcao2,30,1.9999
+Hill Climbing,funcao2,31,1.0061
+Hill Climbing,funcao2,32,1.0062
+Hill Climbing,funcao2,33,1.0063
+Hill Climbing,funcao2,34,1.0060
+Hill Climbing,funcao2,35,1.0016
+Hill Climbing,funcao2,36,1.0052
+Hill Climbing,funcao2,37,1.0046
+Hill Climbing,funcao2,38,1.0063
+Hill Climbing,funcao2,39,1.0060
+Hill Climbing,funcao2,40,1.0056
+Hill Climbing,funcao2,41,1.0054
+Hill Climbing,funcao2,42,1.0047
+Hill Climbing,funcao2,43,1.9989
+Hill Climbing,funcao2,44,1.0059
+Hill Climbing,funcao2,45,1.0054
+Hill Climbing,funcao2,46,2.0023
+Hill Climbing,funcao2,47,1.0053
+Hill Climbing,funcao2,48,1.0060
+Hill Climbing,funcao2,49,1.0061
+Hill Climbing,funcao2,50,1.0056
+Hill Climbing,funcao2,51,1.0051
+Hill Climbing,funcao2,52,1.0064
+Hill Climbing,funcao2,53,1.0050
+Hill Climbing,funcao2,54,1.0051
+Hill Climbing,funcao2,55,1.0062
+Hill Climbing,funcao2,56,2.0028
+Hill Climbing,funcao2,57,1.0062
+Hill Climbing,funcao2,58,2.0031
+Hill Climbing,funcao2,59,1.0057
+Hill Climbing,funcao2,60,2.0024
+Hill Climbing,funcao2,61,1.0064
+Hill Climbing,funcao2,62,1.0061
+Hill Climbing,funcao2,63,1.0064
+Hill Climbing,funcao2,64,1.0055
+Hill Climbing,funcao2,65,1.0053
+Hill Climbing,funcao2,66,1.0049
+Hill Climbing,funcao2,67,1.0055
+Hill Climbing,funcao2,68,1.0063
+Hill Climbing,funcao2,69,1.0063
+Hill Climbing,funcao2,70,1.0064
+Hill Climbing,funcao2,71,1.0060
+Hill Climbing,funcao2,72,1.0051
+Hill Climbing,funcao2,73,1.0054
+Hill Climbing,funcao2,74,1.9973
+Hill Climbing,funcao2,75,1.0062
+Hill Climbing,funcao2,76,1.0058
+Hill Climbing,funcao2,77,1.0046
+Hill Climbing,funcao2,78,1.0059
+Hill Climbing,funcao2,79,1.0039
+Hill Climbing,funcao2,80,1.0051
+Hill Climbing,funcao2,81,1.0045
+Hill Climbing,funcao2,82,1.0063
+Hill Climbing,funcao2,83,1.0038
+Hill Climbing,funcao2,84,1.0061
+Hill Climbing,funcao2,85,1.0061
+Hill Climbing,funcao2,86,1.9958
+Hill Climbing,funcao2,87,1.0062
+Hill Climbing,funcao2,88,1.0062
+Hill Climbing,funcao2,89,1.0050
+Hill Climbing,funcao2,90,1.0061
+Hill Climbing,funcao2,91,1.0058
+Hill Climbing,funcao2,92,2.0006
+Hill Climbing,funcao2,93,1.0046
+Hill Climbing,funcao2,94,1.0056
+Hill Climbing,funcao2,95,1.0064
+Hill Climbing,funcao2,96,1.0060
+Hill Climbing,funcao2,97,1.0055
+Hill Climbing,funcao2,98,1.0064
+Hill Climbing,funcao2,99,1.0062
+Hill Climbing,funcao2,100,1.0055
+Hill Climbing,funcao3,1,0.1033
+Hill Climbing,funcao3,2,0.1559
+Hill Climbing,funcao3,3,0.1002
+Hill Climbing,funcao3,4,0.0996
+Hill Climbing,funcao3,5,0.0320
+Hill Climbing,funcao3,6,0.0380
+Hill Climbing,funcao3,7,0.0693
+Hill Climbing,funcao3,8,0.1294
+Hill Climbing,funcao3,9,0.1258
+Hill Climbing,funcao3,10,0.2360
+Hill Climbing,funcao3,11,0.0172
+Hill Climbing,funcao3,12,0.0636
+Hill Climbing,funcao3,13,0.2009
+Hill Climbing,funcao3,14,0.1879
+Hill Climbing,funcao3,15,0.1015
+Hill Climbing,funcao3,16,0.1849
+Hill Climbing,funcao3,17,0.1139
+Hill Climbing,funcao3,18,0.1793
+Hill Climbing,funcao3,19,0.0237
+Hill Climbing,funcao3,20,0.0620
+Hill Climbing,funcao3,21,0.1464
+Hill Climbing,funcao3,22,0.0705
+Hill Climbing,funcao3,23,0.0058
+Hill Climbing,funcao3,24,0.0648
+Hill Climbing,funcao3,25,0.0179
+Hill Climbing,funcao3,26,0.0828
+Hill Climbing,funcao3,27,0.0571
+Hill Climbing,funcao3,28,0.0950
+Hill Climbing,funcao3,29,0.0733
+Hill Climbing,funcao3,30,0.0161
+Hill Climbing,funcao3,31,0.0475
+Hill Climbing,funcao3,32,0.0289
+Hill Climbing,funcao3,33,0.0721
+Hill Climbing,funcao3,34,0.0371
+Hill Climbing,funcao3,35,0.0380
+Hill Climbing,funcao3,36,0.0912
+Hill Climbing,funcao3,37,0.0323
+Hill Climbing,funcao3,38,0.2185
+Hill Climbing,funcao3,39,0.0495
+Hill Climbing,funcao3,40,0.0714
+Hill Climbing,funcao3,41,0.0479
+Hill Climbing,funcao3,42,0.2031
+Hill Climbing,funcao3,43,0.0572
+Hill Climbing,funcao3,44,0.0758
+Hill Climbing,funcao3,45,0.0276
+Hill Climbing,funcao3,46,0.1378
+Hill Climbing,funcao3,47,0.1516
+Hill Climbing,funcao3,48,0.0561
+Hill Climbing,funcao3,49,0.1420
+Hill Climbing,funcao3,50,0.0055
+Hill Climbing,funcao3,51,0.1198
+Hill Climbing,funcao3,52,0.1711
+Hill Climbing,funcao3,53,0.2012
+Hill Climbing,funcao3,54,0.1062
+Hill Climbing,funcao3,55,0.0188
+Hill Climbing,funcao3,56,0.0746
+Hill Climbing,funcao3,57,0.0436
+Hill Climbing,funcao3,58,0.0732
+Hill Climbing,funcao3,59,0.0976
+Hill Climbing,funcao3,60,0.1116
+Hill Climbing,funcao3,61,0.0312
+Hill Climbing,funcao3,62,0.1309
+Hill Climbing,funcao3,63,0.0696
+Hill Climbing,funcao3,64,0.0532
+Hill Climbing,funcao3,65,0.0878
+Hill Climbing,funcao3,66,0.0397
+Hill Climbing,funcao3,67,0.0267
+Hill Climbing,funcao3,68,0.0504
+Hill Climbing,funcao3,69,0.1021
+Hill Climbing,funcao3,70,0.0912
+Hill Climbing,funcao3,71,0.1393
+Hill Climbing,funcao3,72,0.0402
+Hill Climbing,funcao3,73,0.1398
+Hill Climbing,funcao3,74,0.1222
+Hill Climbing,funcao3,75,0.0435
+Hill Climbing,funcao3,76,0.0593
+Hill Climbing,funcao3,77,0.0952
+Hill Climbing,funcao3,78,0.1339
+Hill Climbing,funcao3,79,0.0376
+Hill Climbing,funcao3,80,0.2404
+Hill Climbing,funcao3,81,0.0658
+Hill Climbing,funcao3,82,0.0221
+Hill Climbing,funcao3,83,0.2368
+Hill Climbing,funcao3,84,0.1775
+Hill Climbing,funcao3,85,0.0933
+Hill Climbing,funcao3,86,0.0298
+Hill Climbing,funcao3,87,0.0929
+Hill Climbing,funcao3,88,0.0525
+Hill Climbing,funcao3,89,0.0781
+Hill Climbing,funcao3,90,0.0899
+Hill Climbing,funcao3,91,0.0854
+Hill Climbing,funcao3,92,0.0370
+Hill Climbing,funcao3,93,0.0776
+Hill Climbing,funcao3,94,0.0095
+Hill Climbing,funcao3,95,0.2157
+Hill Climbing,funcao3,96,0.0196
+Hill Climbing,funcao3,97,0.0616
+Hill Climbing,funcao3,98,0.1141
+Hill Climbing,funcao3,99,0.0371
+Hill Climbing,funcao3,100,0.2028
+Hill Climbing,funcao4,1,0.0684
+Hill Climbing,funcao4,2,0.0054
+Hill Climbing,funcao4,3,0.0969
+Hill Climbing,funcao4,4,0.0718
+Hill Climbing,funcao4,5,0.1566
+Hill Climbing,funcao4,6,0.1247
+Hill Climbing,funcao4,7,0.0357
+Hill Climbing,funcao4,8,0.1296
+Hill Climbing,funcao4,9,0.4378
+Hill Climbing,funcao4,10,0.1947
+Hill Climbing,funcao4,11,0.1663
+Hill Climbing,funcao4,12,0.0165
+Hill Climbing,funcao4,13,0.0571
+Hill Climbing,funcao4,14,0.0394
+Hill Climbing,funcao4,15,0.1838
+Hill Climbing,funcao4,16,0.0041
+Hill Climbing,funcao4,17,0.0306
+Hill Climbing,funcao4,18,0.2018
+Hill Climbing,funcao4,19,0.3474
+Hill Climbing,funcao4,20,0.5220
+Hill Climbing,funcao4,21,0.0132
+Hill Climbing,funcao4,22,0.1709
+Hill Climbing,funcao4,23,0.1692
+Hill Climbing,funcao4,24,0.3133
+Hill Climbing,funcao4,25,0.0236
+Hill Climbing,funcao4,26,0.1870
+Hill Climbing,funcao4,27,0.0646
+Hill Climbing,funcao4,28,0.1433
+Hill Climbing,funcao4,29,0.0462
+Hill Climbing,funcao4,30,0.5165
+Hill Climbing,funcao4,31,0.0119
+Hill Climbing,funcao4,32,1.0191
+Hill Climbing,funcao4,33,0.0117
+Hill Climbing,funcao4,34,0.1027
+Hill Climbing,funcao4,35,0.0879
+Hill Climbing,funcao4,36,0.0194
+Hill Climbing,funcao4,37,0.0197
+Hill Climbing,funcao4,38,0.0208
+Hill Climbing,funcao4,39,0.0899
+Hill Climbing,funcao4,40,0.0678
+Hill Climbing,funcao4,41,0.2256
+Hill Climbing,funcao4,42,1.1329
+Hill Climbing,funcao4,43,0.8451
+Hill Climbing,funcao4,44,0.0231
+Hill Climbing,funcao4,45,0.3186
+Hill Climbing,funcao4,46,0.0701
+Hill Climbing,funcao4,47,0.1075
+Hill Climbing,funcao4,48,0.0612
+Hill Climbing,funcao4,49,0.1186
+Hill Climbing,funcao4,50,0.0586
+Hill Climbing,funcao4,51,0.0202
+Hill Climbing,funcao4,52,0.1500
+Hill Climbing,funcao4,53,0.0187
+Hill Climbing,funcao4,54,0.0081
+Hill Climbing,funcao4,55,0.3011
+Hill Climbing,funcao4,56,0.0827
+Hill Climbing,funcao4,57,0.2306
+Hill Climbing,funcao4,58,0.5341
+Hill Climbing,funcao4,59,0.0472
+Hill Climbing,funcao4,60,0.0984
+Hill Climbing,funcao4,61,0.0247
+Hill Climbing,funcao4,62,0.0209
+Hill Climbing,funcao4,63,0.0727
+Hill Climbing,funcao4,64,0.0220
+Hill Climbing,funcao4,65,0.0393
+Hill Climbing,funcao4,66,0.0291
+Hill Climbing,funcao4,67,0.1592
+Hill Climbing,funcao4,68,0.0056
+Hill Climbing,funcao4,69,0.6070
+Hill Climbing,funcao4,70,0.0186
+Hill Climbing,funcao4,71,0.0960
+Hill Climbing,funcao4,72,0.0910
+Hill Climbing,funcao4,73,1.0039
+Hill Climbing,funcao4,74,0.0393
+Hill Climbing,funcao4,75,0.0502
+Hill Climbing,funcao4,76,0.1071
+Hill Climbing,funcao4,77,0.2200
+Hill Climbing,funcao4,78,0.1192
+Hill Climbing,funcao4,79,0.0670
+Hill Climbing,funcao4,80,0.0771
+Hill Climbing,funcao4,81,0.3018
+Hill Climbing,funcao4,82,0.1497
+Hill Climbing,funcao4,83,0.1665
+Hill Climbing,funcao4,84,0.0389
+Hill Climbing,funcao4,85,0.1412
+Hill Climbing,funcao4,86,0.1398
+Hill Climbing,funcao4,87,0.0651
+Hill Climbing,funcao4,88,0.0707
+Hill Climbing,funcao4,89,0.0622
+Hill Climbing,funcao4,90,0.0339
+Hill Climbing,funcao4,91,0.0164
+Hill Climbing,funcao4,92,0.5703
+Hill Climbing,funcao4,93,0.0231
+Hill Climbing,funcao4,94,1.1887
+Hill Climbing,funcao4,95,0.1768
+Hill Climbing,funcao4,96,0.1229
+Hill Climbing,funcao4,97,0.0516
+Hill Climbing,funcao4,98,0.2586
+Hill Climbing,funcao4,99,0.3144
+Hill Climbing,funcao4,100,0.0732
+Hill Climbing,funcao5,1,1.4370
+Hill Climbing,funcao5,2,1.4370
+Hill Climbing,funcao5,3,1.4370
+Hill Climbing,funcao5,4,1.4370
+Hill Climbing,funcao5,5,1.4370
+Hill Climbing,funcao5,6,1.4370
+Hill Climbing,funcao5,7,1.4370
+Hill Climbing,funcao5,8,1.4370
+Hill Climbing,funcao5,9,1.4370
+Hill Climbing,funcao5,10,1.4370
+Hill Climbing,funcao5,11,1.4370
+Hill Climbing,funcao5,12,1.4370
+Hill Climbing,funcao5,13,1.4370
+Hill Climbing,funcao5,14,1.4370
+Hill Climbing,funcao5,15,1.4370
+Hill Climbing,funcao5,16,1.4370
+Hill Climbing,funcao5,17,1.4370
+Hill Climbing,funcao5,18,1.4370
+Hill Climbing,funcao5,19,1.4370
+Hill Climbing,funcao5,20,1.4370
+Hill Climbing,funcao5,21,1.4370
+Hill Climbing,funcao5,22,1.4370
+Hill Climbing,funcao5,23,1.4370
+Hill Climbing,funcao5,24,1.4370
+Hill Climbing,funcao5,25,1.4370
+Hill Climbing,funcao5,26,1.4370
+Hill Climbing,funcao5,27,1.4370
+Hill Climbing,funcao5,28,1.4370
+Hill Climbing,funcao5,29,1.4370
+Hill Climbing,funcao5,30,1.4370
+Hill Climbing,funcao5,31,1.4370
+Hill Climbing,funcao5,32,1.4370
+Hill Climbing,funcao5,33,1.4370
+Hill Climbing,funcao5,34,1.4370
+Hill Climbing,funcao5,35,1.4370
+Hill Climbing,funcao5,36,1.4370
+Hill Climbing,funcao5,37,1.4370
+Hill Climbing,funcao5,38,1.4370
+Hill Climbing,funcao5,39,1.4370
+Hill Climbing,funcao5,40,1.4370
+Hill Climbing,funcao5,41,1.4370
+Hill Climbing,funcao5,42,1.4370
+Hill Climbing,funcao5,43,1.4370
+Hill Climbing,funcao5,44,1.4370
+Hill Climbing,funcao5,45,1.4370
+Hill Climbing,funcao5,46,1.4370
+Hill Climbing,funcao5,47,1.4370
+Hill Climbing,funcao5,48,1.4370
+Hill Climbing,funcao5,49,1.4370
+Hill Climbing,funcao5,50,1.4370
+Hill Climbing,funcao5,51,1.4370
+Hill Climbing,funcao5,52,1.4370
+Hill Climbing,funcao5,53,1.4370
+Hill Climbing,funcao5,54,1.4370
+Hill Climbing,funcao5,55,1.4370
+Hill Climbing,funcao5,56,1.4370
+Hill Climbing,funcao5,57,1.4370
+Hill Climbing,funcao5,58,1.4370
+Hill Climbing,funcao5,59,1.4370
+Hill Climbing,funcao5,60,1.4370
+Hill Climbing,funcao5,61,1.4370
+Hill Climbing,funcao5,62,1.4370
+Hill Climbing,funcao5,63,1.4370
+Hill Climbing,funcao5,64,1.4370
+Hill Climbing,funcao5,65,1.4370
+Hill Climbing,funcao5,66,1.4370
+Hill Climbing,funcao5,67,1.4370
+Hill Climbing,funcao5,68,1.4370
+Hill Climbing,funcao5,69,1.4370
+Hill Climbing,funcao5,70,1.4370
+Hill Climbing,funcao5,71,1.4370
+Hill Climbing,funcao5,72,1.4370
+Hill Climbing,funcao5,73,1.4370
+Hill Climbing,funcao5,74,1.4370
+Hill Climbing,funcao5,75,1.4370
+Hill Climbing,funcao5,76,1.4370
+Hill Climbing,funcao5,77,1.4370
+Hill Climbing,funcao5,78,1.4370
+Hill Climbing,funcao5,79,1.4370
+Hill Climbing,funcao5,80,1.4370
+Hill Climbing,funcao5,81,1.4370
+Hill Climbing,funcao5,82,1.4370
+Hill Climbing,funcao5,83,1.4370
+Hill Climbing,funcao5,84,1.4370
+Hill Climbing,funcao5,85,1.4370
+Hill Climbing,funcao5,86,1.4370
+Hill Climbing,funcao5,87,1.4370
+Hill Climbing,funcao5,88,1.4370
+Hill Climbing,funcao5,89,1.4370
+Hill Climbing,funcao5,90,1.4370
+Hill Climbing,funcao5,91,1.4370
+Hill Climbing,funcao5,92,1.4370
+Hill Climbing,funcao5,93,1.4370
+Hill Climbing,funcao5,94,1.4370
+Hill Climbing,funcao5,95,1.4370
+Hill Climbing,funcao5,96,1.4370
+Hill Climbing,funcao5,97,1.4370
+Hill Climbing,funcao5,98,1.4370
+Hill Climbing,funcao5,99,1.4370
+Hill Climbing,funcao5,100,1.4370
+Hill Climbing,funcao6,1,6.1943
+Hill Climbing,funcao6,2,2.2514
+Hill Climbing,funcao6,3,2.1989
+Hill Climbing,funcao6,4,3.9929
+Hill Climbing,funcao6,5,5.8361
+Hill Climbing,funcao6,6,2.2412
+Hill Climbing,funcao6,7,6.1753
+Hill Climbing,funcao6,8,2.2538
+Hill Climbing,funcao6,9,2.0458
+Hill Climbing,funcao6,10,2.2032
+Hill Climbing,funcao6,11,2.2352
+Hill Climbing,funcao6,12,2.1957
+Hill Climbing,funcao6,13,1.9619
+Hill Climbing,funcao6,14,6.0788
+Hill Climbing,funcao6,15,2.2273
+Hill Climbing,funcao6,16,2.2288
+Hill Climbing,funcao6,17,6.2303
+Hill Climbing,funcao6,18,2.1842
+Hill Climbing,funcao6,19,2.2251
+Hill Climbing,funcao6,20,2.1648
+Hill Climbing,funcao6,21,2.2042
+Hill Climbing,funcao6,22,6.1754
+Hill Climbing,funcao6,23,5.9611
+Hill Climbing,funcao6,24,5.7120
+Hill Climbing,funcao6,25,4.2554
+Hill Climbing,funcao6,26,5.9695
+Hill Climbing,funcao6,27,2.2430
+Hill Climbing,funcao6,28,4.0915
+Hill Climbing,funcao6,29,2.2307
+Hill Climbing,funcao6,30,2.2567
+Hill Climbing,funcao6,31,4.2193
+Hill Climbing,funcao6,32,3.9445
+Hill Climbing,funcao6,33,6.2268
+Hill Climbing,funcao6,34,2.2522
+Hill Climbing,funcao6,35,6.1541
+Hill Climbing,funcao6,36,2.1742
+Hill Climbing,funcao6,37,6.2239
+Hill Climbing,funcao6,38,4.0563
+Hill Climbing,funcao6,39,6.0812
+Hill Climbing,funcao6,40,2.1992
+Hill Climbing,funcao6,41,2.2045
+Hill Climbing,funcao6,42,4.1565
+Hill Climbing,funcao6,43,2.2524
+Hill Climbing,funcao6,44,2.1424
+Hill Climbing,funcao6,45,2.2318
+Hill Climbing,funcao6,46,2.2186
+Hill Climbing,funcao6,47,6.1644
+Hill Climbing,funcao6,48,4.2059
+Hill Climbing,funcao6,49,2.2526
+Hill Climbing,funcao6,50,6.1996
+Hill Climbing,funcao6,51,6.1251
+Hill Climbing,funcao6,52,4.1657
+Hill Climbing,funcao6,53,4.2484
+Hill Climbing,funcao6,54,2.2427
+Hill Climbing,funcao6,55,2.2467
+Hill Climbing,funcao6,56,2.2552
+Hill Climbing,funcao6,57,6.0674
+Hill Climbing,funcao6,58,4.2029
+Hill Climbing,funcao6,59,2.2218
+Hill Climbing,funcao6,60,2.1857
+Hill Climbing,funcao6,61,2.2394
+Hill Climbing,funcao6,62,4.1752
+Hill Climbing,funcao6,63,6.2111
+Hill Climbing,funcao6,64,4.2390
+Hill Climbing,funcao6,65,2.2344
+Hill Climbing,funcao6,66,2.2557
+Hill Climbing,funcao6,67,6.2225
+Hill Climbing,funcao6,68,2.1918
+Hill Climbing,funcao6,69,4.2368
+Hill Climbing,funcao6,70,2.2273
+Hill Climbing,funcao6,71,6.1187
+Hill Climbing,funcao6,72,2.2265
+Hill Climbing,funcao6,73,2.2582
+Hill Climbing,funcao6,74,6.1600
+Hill Climbing,funcao6,75,5.9253
+Hill Climbing,funcao6,76,2.1998
+Hill Climbing,funcao6,77,4.2349
+Hill Climbing,funcao6,78,4.2488
+Hill Climbing,funcao6,79,2.2419
+Hill Climbing,funcao6,80,4.2156
+Hill Climbing,funcao6,81,4.1068
+Hill Climbing,funcao6,82,4.1183
+Hill Climbing,funcao6,83,2.2537
+Hill Climbing,funcao6,84,2.1771
+Hill Climbing,funcao6,85,2.2590
+Hill Climbing,funcao6,86,2.2490
+Hill Climbing,funcao6,87,6.1531
+Hill Climbing,funcao6,88,2.2579
+Hill Climbing,funcao6,89,4.2387
+Hill Climbing,funcao6,90,6.1897
+Hill Climbing,funcao6,91,6.2094
+Hill Climbing,funcao6,92,6.1395
+Hill Climbing,funcao6,93,6.2223
+Hill Climbing,funcao6,94,4.2548
+Hill Climbing,funcao6,95,6.1739
+Hill Climbing,funcao6,96,6.1495
+Hill Climbing,funcao6,97,2.2527
+Hill Climbing,funcao6,98,2.2321
+Hill Climbing,funcao6,99,2.2219
+Hill Climbing,funcao6,100,2.2570
+Busca Local Aleatória,funcao1,1,0.0006
+Busca Local Aleatória,funcao1,2,0.0001
+Busca Local Aleatória,funcao1,3,0.0003
+Busca Local Aleatória,funcao1,4,0.0000
+Busca Local Aleatória,funcao1,5,0.0002
+Busca Local Aleatória,funcao1,6,0.0001
+Busca Local Aleatória,funcao1,7,0.0002
+Busca Local Aleatória,funcao1,8,0.0003
+Busca Local Aleatória,funcao1,9,0.0001
+Busca Local Aleatória,funcao1,10,0.0001
+Busca Local Aleatória,funcao1,11,0.0011
+Busca Local Aleatória,funcao1,12,0.0000
+Busca Local Aleatória,funcao1,13,0.0001
+Busca Local Aleatória,funcao1,14,0.0006
+Busca Local Aleatória,funcao1,15,0.0001
+Busca Local Aleatória,funcao1,16,0.0005
+Busca Local Aleatória,funcao1,17,0.0004
+Busca Local Aleatória,funcao1,18,0.0005
+Busca Local Aleatória,funcao1,19,0.0001
+Busca Local Aleatória,funcao1,20,0.0002
+Busca Local Aleatória,funcao1,21,0.0004
+Busca Local Aleatória,funcao1,22,0.0005
+Busca Local Aleatória,funcao1,23,0.0003
+Busca Local Aleatória,funcao1,24,0.0004
+Busca Local Aleatória,funcao1,25,0.0002
+Busca Local Aleatória,funcao1,26,0.0002
+Busca Local Aleatória,funcao1,27,0.0009
+Busca Local Aleatória,funcao1,28,0.0004
+Busca Local Aleatória,funcao1,29,0.0002
+Busca Local Aleatória,funcao1,30,0.0002
+Busca Local Aleatória,funcao1,31,0.0004
+Busca Local Aleatória,funcao1,32,0.0005
+Busca Local Aleatória,funcao1,33,0.0000
+Busca Local Aleatória,funcao1,34,0.0004
+Busca Local Aleatória,funcao1,35,0.0006
+Busca Local Aleatória,funcao1,36,0.0006
+Busca Local Aleatória,funcao1,37,0.0001
+Busca Local Aleatória,funcao1,38,0.0003
+Busca Local Aleatória,funcao1,39,0.0010
+Busca Local Aleatória,funcao1,40,0.0007
+Busca Local Aleatória,funcao1,41,0.0002
+Busca Local Aleatória,funcao1,42,0.0001
+Busca Local Aleatória,funcao1,43,0.0000
+Busca Local Aleatória,funcao1,44,0.0023
+Busca Local Aleatória,funcao1,45,0.0004
+Busca Local Aleatória,funcao1,46,0.0001
+Busca Local Aleatória,funcao1,47,0.0001
+Busca Local Aleatória,funcao1,48,0.0001
+Busca Local Aleatória,funcao1,49,0.0001
+Busca Local Aleatória,funcao1,50,0.0001
+Busca Local Aleatória,funcao1,51,0.0002
+Busca Local Aleatória,funcao1,52,0.0002
+Busca Local Aleatória,funcao1,53,0.0003
+Busca Local Aleatória,funcao1,54,0.0012
+Busca Local Aleatória,funcao1,55,0.0005
+Busca Local Aleatória,funcao1,56,0.0002
+Busca Local Aleatória,funcao1,57,0.0002
+Busca Local Aleatória,funcao1,58,0.0006
+Busca Local Aleatória,funcao1,59,0.0001
+Busca Local Aleatória,funcao1,60,0.0006
+Busca Local Aleatória,funcao1,61,0.0001
+Busca Local Aleatória,funcao1,62,0.0001
+Busca Local Aleatória,funcao1,63,0.0003
+Busca Local Aleatória,funcao1,64,0.0010
+Busca Local Aleatória,funcao1,65,0.0001
+Busca Local Aleatória,funcao1,66,0.0000
+Busca Local Aleatória,funcao1,67,0.0001
+Busca Local Aleatória,funcao1,68,0.0002
+Busca Local Aleatória,funcao1,69,0.0001
+Busca Local Aleatória,funcao1,70,0.0000
+Busca Local Aleatória,funcao1,71,0.0001
+Busca Local Aleatória,funcao1,72,0.0001
+Busca Local Aleatória,funcao1,73,0.0003
+Busca Local Aleatória,funcao1,74,0.0005
+Busca Local Aleatória,funcao1,75,0.0001
+Busca Local Aleatória,funcao1,76,0.0006
+Busca Local Aleatória,funcao1,77,0.0002
+Busca Local Aleatória,funcao1,78,0.0000
+Busca Local Aleatória,funcao1,79,0.0006
+Busca Local Aleatória,funcao1,80,0.0001
+Busca Local Aleatória,funcao1,81,0.0001
+Busca Local Aleatória,funcao1,82,0.0003
+Busca Local Aleatória,funcao1,83,0.0002
+Busca Local Aleatória,funcao1,84,0.0002
+Busca Local Aleatória,funcao1,85,0.0001
+Busca Local Aleatória,funcao1,86,0.0002
+Busca Local Aleatória,funcao1,87,0.0000
+Busca Local Aleatória,funcao1,88,0.0007
+Busca Local Aleatória,funcao1,89,0.0002
+Busca Local Aleatória,funcao1,90,0.0001
+Busca Local Aleatória,funcao1,91,0.0004
+Busca Local Aleatória,funcao1,92,0.0001
+Busca Local Aleatória,funcao1,93,0.0001
+Busca Local Aleatória,funcao1,94,0.0011
+Busca Local Aleatória,funcao1,95,0.0001
+Busca Local Aleatória,funcao1,96,0.0004
+Busca Local Aleatória,funcao1,97,0.0002
+Busca Local Aleatória,funcao1,98,0.0003
+Busca Local Aleatória,funcao1,99,0.0003
+Busca Local Aleatória,funcao1,100,0.0004
+Busca Local Aleatória,funcao2,1,1.0058
+Busca Local Aleatória,funcao2,2,1.0064
+Busca Local Aleatória,funcao2,3,2.0030
+Busca Local Aleatória,funcao2,4,2.0021
+Busca Local Aleatória,funcao2,5,2.0029
+Busca Local Aleatória,funcao2,6,2.0012
+Busca Local Aleatória,funcao2,7,2.0026
+Busca Local Aleatória,funcao2,8,2.0023
+Busca Local Aleatória,funcao2,9,1.0056
+Busca Local Aleatória,funcao2,10,2.0030
+Busca Local Aleatória,funcao2,11,2.0025
+Busca Local Aleatória,funcao2,12,1.0061
+Busca Local Aleatória,funcao2,13,2.0010
+Busca Local Aleatória,funcao2,14,2.0028
+Busca Local Aleatória,funcao2,15,2.0029
+Busca Local Aleatória,funcao2,16,2.0025
+Busca Local Aleatória,funcao2,17,2.0026
+Busca Local Aleatória,funcao2,18,2.0027
+Busca Local Aleatória,funcao2,19,2.0024
+Busca Local Aleatória,funcao2,20,2.0017
+Busca Local Aleatória,funcao2,21,2.0031
+Busca Local Aleatória,funcao2,22,2.0018
+Busca Local Aleatória,funcao2,23,2.0029
+Busca Local Aleatória,funcao2,24,2.0027
+Busca Local Aleatória,funcao2,25,2.0031
+Busca Local Aleatória,funcao2,26,2.0022
+Busca Local Aleatória,funcao2,27,2.0026
+Busca Local Aleatória,funcao2,28,2.0026
+Busca Local Aleatória,funcao2,29,1.0062
+Busca Local Aleatória,funcao2,30,2.0030
+Busca Local Aleatória,funcao2,31,2.0031
+Busca Local Aleatória,funcao2,32,2.0030
+Busca Local Aleatória,funcao2,33,2.0031
+Busca Local Aleatória,funcao2,34,2.0031
+Busca Local Aleatória,funcao2,35,2.0029
+Busca Local Aleatória,funcao2,36,2.0028
+Busca Local Aleatória,funcao2,37,2.0016
+Busca Local Aleatória,funcao2,38,1.0063
+Busca Local Aleatória,funcao2,39,2.0031
+Busca Local Aleatória,funcao2,40,2.0027
+Busca Local Aleatória,funcao2,41,1.0063
+Busca Local Aleatória,funcao2,42,2.0029
+Busca Local Aleatória,funcao2,43,2.0026
+Busca Local Aleatória,funcao2,44,2.0031
+Busca Local Aleatória,funcao2,45,2.0020
+Busca Local Aleatória,funcao2,46,2.0021
+Busca Local Aleatória,funcao2,47,2.0027
+Busca Local Aleatória,funcao2,48,1.0061
+Busca Local Aleatória,funcao2,49,2.0023
+Busca Local Aleatória,funcao2,50,2.0015
+Busca Local Aleatória,funcao2,51,2.0026
+Busca Local Aleatória,funcao2,52,2.0028
+Busca Local Aleatória,funcao2,53,2.0024
+Busca Local Aleatória,funcao2,54,2.0031
+Busca Local Aleatória,funcao2,55,2.0029
+Busca Local Aleatória,funcao2,56,2.0030
+Busca Local Aleatória,funcao2,57,2.0031
+Busca Local Aleatória,funcao2,58,1.0064
+Busca Local Aleatória,funcao2,59,2.0030
+Busca Local Aleatória,funcao2,60,2.0024
+Busca Local Aleatória,funcao2,61,2.0031
+Busca Local Aleatória,funcao2,62,2.0027
+Busca Local Aleatória,funcao2,63,2.0020
+Busca Local Aleatória,funcao2,64,2.0031
+Busca Local Aleatória,funcao2,65,1.0062
+Busca Local Aleatória,funcao2,66,2.0023
+Busca Local Aleatória,funcao2,67,2.0030
+Busca Local Aleatória,funcao2,68,2.0028
+Busca Local Aleatória,funcao2,69,2.0025
+Busca Local Aleatória,funcao2,70,2.0031
+Busca Local Aleatória,funcao2,71,1.0063
+Busca Local Aleatória,funcao2,72,2.0012
+Busca Local Aleatória,funcao2,73,1.0061
+Busca Local Aleatória,funcao2,74,2.0027
+Busca Local Aleatória,funcao2,75,2.0011
+Busca Local Aleatória,funcao2,76,2.0029
+Busca Local Aleatória,funcao2,77,2.0024
+Busca Local Aleatória,funcao2,78,2.0030
+Busca Local Aleatória,funcao2,79,2.0030
+Busca Local Aleatória,funcao2,80,2.0025
+Busca Local Aleatória,funcao2,81,2.0031
+Busca Local Aleatória,funcao2,82,2.0028
+Busca Local Aleatória,funcao2,83,2.0024
+Busca Local Aleatória,funcao2,84,2.0028
+Busca Local Aleatória,funcao2,85,2.0030
+Busca Local Aleatória,funcao2,86,2.0022
+Busca Local Aleatória,funcao2,87,2.0025
+Busca Local Aleatória,funcao2,88,2.0029
+Busca Local Aleatória,funcao2,89,2.0006
+Busca Local Aleatória,funcao2,90,2.0029
+Busca Local Aleatória,funcao2,91,2.0011
+Busca Local Aleatória,funcao2,92,2.0031
+Busca Local Aleatória,funcao2,93,2.0030
+Busca Local Aleatória,funcao2,94,1.0064
+Busca Local Aleatória,funcao2,95,2.0020
+Busca Local Aleatória,funcao2,96,2.0026
+Busca Local Aleatória,funcao2,97,2.0031
+Busca Local Aleatória,funcao2,98,2.0029
+Busca Local Aleatória,funcao2,99,1.0052
+Busca Local Aleatória,funcao2,100,2.0016
+Busca Local Aleatória,funcao3,1,0.0765
+Busca Local Aleatória,funcao3,2,0.0452
+Busca Local Aleatória,funcao3,3,0.0227
+Busca Local Aleatória,funcao3,4,0.0280
+Busca Local Aleatória,funcao3,5,0.0220
+Busca Local Aleatória,funcao3,6,0.0495
+Busca Local Aleatória,funcao3,7,0.0855
+Busca Local Aleatória,funcao3,8,0.0508
+Busca Local Aleatória,funcao3,9,0.0512
+Busca Local Aleatória,funcao3,10,0.0244
+Busca Local Aleatória,funcao3,11,0.0348
+Busca Local Aleatória,funcao3,12,0.0543
+Busca Local Aleatória,funcao3,13,0.0206
+Busca Local Aleatória,funcao3,14,0.0522
+Busca Local Aleatória,funcao3,15,0.1095
+Busca Local Aleatória,funcao3,16,0.0927
+Busca Local Aleatória,funcao3,17,0.0241
+Busca Local Aleatória,funcao3,18,0.0165
+Busca Local Aleatória,funcao3,19,0.1078
+Busca Local Aleatória,funcao3,20,0.0511
+Busca Local Aleatória,funcao3,21,0.0548
+Busca Local Aleatória,funcao3,22,0.0176
+Busca Local Aleatória,funcao3,23,0.0685
+Busca Local Aleatória,funcao3,24,0.0173
+Busca Local Aleatória,funcao3,25,0.0971
+Busca Local Aleatória,funcao3,26,0.0599
+Busca Local Aleatória,funcao3,27,0.0728
+Busca Local Aleatória,funcao3,28,0.0368
+Busca Local Aleatória,funcao3,29,0.0752
+Busca Local Aleatória,funcao3,30,0.0164
+Busca Local Aleatória,funcao3,31,0.1608
+Busca Local Aleatória,funcao3,32,0.0397
+Busca Local Aleatória,funcao3,33,0.0792
+Busca Local Aleatória,funcao3,34,0.0887
+Busca Local Aleatória,funcao3,35,0.0538
+Busca Local Aleatória,funcao3,36,0.0973
+Busca Local Aleatória,funcao3,37,0.1271
+Busca Local Aleatória,funcao3,38,0.0091
+Busca Local Aleatória,funcao3,39,0.0522
+Busca Local Aleatória,funcao3,40,0.0306
+Busca Local Aleatória,funcao3,41,0.0410
+Busca Local Aleatória,funcao3,42,0.0071
+Busca Local Aleatória,funcao3,43,0.0172
+Busca Local Aleatória,funcao3,44,0.0461
+Busca Local Aleatória,funcao3,45,0.0104
+Busca Local Aleatória,funcao3,46,0.0469
+Busca Local Aleatória,funcao3,47,0.1256
+Busca Local Aleatória,funcao3,48,0.0926
+Busca Local Aleatória,funcao3,49,0.1157
+Busca Local Aleatória,funcao3,50,0.0716
+Busca Local Aleatória,funcao3,51,0.0431
+Busca Local Aleatória,funcao3,52,0.0429
+Busca Local Aleatória,funcao3,53,0.0197
+Busca Local Aleatória,funcao3,54,0.0446
+Busca Local Aleatória,funcao3,55,0.0162
+Busca Local Aleatória,funcao3,56,0.0493
+Busca Local Aleatória,funcao3,57,0.0453
+Busca Local Aleatória,funcao3,58,0.0773
+Busca Local Aleatória,funcao3,59,0.0079
+Busca Local Aleatória,funcao3,60,0.0212
+Busca Local Aleatória,funcao3,61,0.0517
+Busca Local Aleatória,funcao3,62,0.0613
+Busca Local Aleatória,funcao3,63,0.0371
+Busca Local Aleatória,funcao3,64,0.0839
+Busca Local Aleatória,funcao3,65,0.0524
+Busca Local Aleatória,funcao3,66,0.0476
+Busca Local Aleatória,funcao3,67,0.0870
+Busca Local Aleatória,funcao3,68,0.0208
+Busca Local Aleatória,funcao3,69,0.0473
+Busca Local Aleatória,funcao3,70,0.0232
+Busca Local Aleatória,funcao3,71,0.0583
+Busca Local Aleatória,funcao3,72,0.1470
+Busca Local Aleatória,funcao3,73,0.0370
+Busca Local Aleatória,funcao3,74,0.0194
+Busca Local Aleatória,funcao3,75,0.0376
+Busca Local Aleatória,funcao3,76,0.0601
+Busca Local Aleatória,funcao3,77,0.0098
+Busca Local Aleatória,funcao3,78,0.0291
+Busca Local Aleatória,funcao3,79,0.0535
+Busca Local Aleatória,funcao3,80,0.0613
+Busca Local Aleatória,funcao3,81,0.0238
+Busca Local Aleatória,funcao3,82,0.0409
+Busca Local Aleatória,funcao3,83,0.0468
+Busca Local Aleatória,funcao3,84,0.0503
+Busca Local Aleatória,funcao3,85,0.1034
+Busca Local Aleatória,funcao3,86,0.1024
+Busca Local Aleatória,funcao3,87,0.0900
+Busca Local Aleatória,funcao3,88,0.0354
+Busca Local Aleatória,funcao3,89,0.0648
+Busca Local Aleatória,funcao3,90,0.0683
+Busca Local Aleatória,funcao3,91,0.0167
+Busca Local Aleatória,funcao3,92,0.0648
+Busca Local Aleatória,funcao3,93,0.0627
+Busca Local Aleatória,funcao3,94,0.0241
+Busca Local Aleatória,funcao3,95,0.0492
+Busca Local Aleatória,funcao3,96,0.0553
+Busca Local Aleatória,funcao3,97,0.1599
+Busca Local Aleatória,funcao3,98,0.0228
+Busca Local Aleatória,funcao3,99,0.0899
+Busca Local Aleatória,funcao3,100,0.0133
+Busca Local Aleatória,funcao4,1,0.1161
+Busca Local Aleatória,funcao4,2,0.2740
+Busca Local Aleatória,funcao4,3,0.0440
+Busca Local Aleatória,funcao4,4,0.3557
+Busca Local Aleatória,funcao4,5,0.0288
+Busca Local Aleatória,funcao4,6,0.1413
+Busca Local Aleatória,funcao4,7,0.0492
+Busca Local Aleatória,funcao4,8,0.0250
+Busca Local Aleatória,funcao4,9,0.1131
+Busca Local Aleatória,funcao4,10,0.0088
+Busca Local Aleatória,funcao4,11,1.0730
+Busca Local Aleatória,funcao4,12,0.0478
+Busca Local Aleatória,funcao4,13,0.1452
+Busca Local Aleatória,funcao4,14,0.0200
+Busca Local Aleatória,funcao4,15,0.0305
+Busca Local Aleatória,funcao4,16,0.1340
+Busca Local Aleatória,funcao4,17,0.0174
+Busca Local Aleatória,funcao4,18,0.0175
+Busca Local Aleatória,funcao4,19,0.1342
+Busca Local Aleatória,funcao4,20,0.0466
+Busca Local Aleatória,funcao4,21,0.1580
+Busca Local Aleatória,funcao4,22,0.9996
+Busca Local Aleatória,funcao4,23,0.2150
+Busca Local Aleatória,funcao4,24,0.0160
+Busca Local Aleatória,funcao4,25,0.0420
+Busca Local Aleatória,funcao4,26,0.1032
+Busca Local Aleatória,funcao4,27,0.1316
+Busca Local Aleatória,funcao4,28,0.0620
+Busca Local Aleatória,funcao4,29,1.1038
+Busca Local Aleatória,funcao4,30,0.0785
+Busca Local Aleatória,funcao4,31,0.1196
+Busca Local Aleatória,funcao4,32,0.1226
+Busca Local Aleatória,funcao4,33,0.0399
+Busca Local Aleatória,funcao4,34,1.9938
+Busca Local Aleatória,funcao4,35,0.0072
+Busca Local Aleatória,funcao4,36,0.0711
+Busca Local Aleatória,funcao4,37,0.0135
+Busca Local Aleatória,funcao4,38,0.0022
+Busca Local Aleatória,funcao4,39,0.1022
+Busca Local Aleatória,funcao4,40,0.1826
+Busca Local Aleatória,funcao4,41,0.0365
+Busca Local Aleatória,funcao4,42,1.0247
+Busca Local Aleatória,funcao4,43,0.0783
+Busca Local Aleatória,funcao4,44,0.0488
+Busca Local Aleatória,funcao4,45,0.0182
+Busca Local Aleatória,funcao4,46,0.0820
+Busca Local Aleatória,funcao4,47,0.1637
+Busca Local Aleatória,funcao4,48,0.0611
+Busca Local Aleatória,funcao4,49,0.0073
+Busca Local Aleatória,funcao4,50,0.0016
+Busca Local Aleatória,funcao4,51,0.0171
+Busca Local Aleatória,funcao4,52,0.0497
+Busca Local Aleatória,funcao4,53,0.0496
+Busca Local Aleatória,funcao4,54,0.0026
+Busca Local Aleatória,funcao4,55,0.0262
+Busca Local Aleatória,funcao4,56,0.0122
+Busca Local Aleatória,funcao4,57,0.0596
+Busca Local Aleatória,funcao4,58,0.0648
+Busca Local Aleatória,funcao4,59,1.0113
+Busca Local Aleatória,funcao4,60,1.1035
+Busca Local Aleatória,funcao4,61,0.0886
+Busca Local Aleatória,funcao4,62,0.0362
+Busca Local Aleatória,funcao4,63,0.0204
+Busca Local Aleatória,funcao4,64,0.0164
+Busca Local Aleatória,funcao4,65,0.0017
+Busca Local Aleatória,funcao4,66,0.0238
+Busca Local Aleatória,funcao4,67,0.0312
+Busca Local Aleatória,funcao4,68,0.0138
+Busca Local Aleatória,funcao4,69,0.0189
+Busca Local Aleatória,funcao4,70,0.0004
+Busca Local Aleatória,funcao4,71,0.0599
+Busca Local Aleatória,funcao4,72,0.0868
+Busca Local Aleatória,funcao4,73,0.1767
+Busca Local Aleatória,funcao4,74,1.0015
+Busca Local Aleatória,funcao4,75,0.0407
+Busca Local Aleatória,funcao4,76,0.0452
+Busca Local Aleatória,funcao4,77,0.0024
+Busca Local Aleatória,funcao4,78,1.4107
+Busca Local Aleatória,funcao4,79,0.0137
+Busca Local Aleatória,funcao4,80,0.0413
+Busca Local Aleatória,funcao4,81,0.0310
+Busca Local Aleatória,funcao4,82,1.0569
+Busca Local Aleatória,funcao4,83,1.0330
+Busca Local Aleatória,funcao4,84,0.2187
+Busca Local Aleatória,funcao4,85,0.1065
+Busca Local Aleatória,funcao4,86,0.0016
+Busca Local Aleatória,funcao4,87,0.0063
+Busca Local Aleatória,funcao4,88,0.0087
+Busca Local Aleatória,funcao4,89,0.0052
+Busca Local Aleatória,funcao4,90,0.0237
+Busca Local Aleatória,funcao4,91,0.0485
+Busca Local Aleatória,funcao4,92,0.0108
+Busca Local Aleatória,funcao4,93,1.0083
+Busca Local Aleatória,funcao4,94,0.0139
+Busca Local Aleatória,funcao4,95,0.0235
+Busca Local Aleatória,funcao4,96,0.0241
+Busca Local Aleatória,funcao4,97,1.0080
+Busca Local Aleatória,funcao4,98,0.0593
+Busca Local Aleatória,funcao4,99,0.0401
+Busca Local Aleatória,funcao4,100,0.0419
+Busca Local Aleatória,funcao5,1,0.5316
+Busca Local Aleatória,funcao5,2,0.9765
+Busca Local Aleatória,funcao5,3,0.5316
+Busca Local Aleatória,funcao5,4,1.4370
+Busca Local Aleatória,funcao5,5,0.5316
+Busca Local Aleatória,funcao5,6,1.4370
+Busca Local Aleatória,funcao5,7,0.9765
+Busca Local Aleatória,funcao5,8,0.9765
+Busca Local Aleatória,funcao5,9,0.5316
+Busca Local Aleatória,funcao5,10,0.9765
+Busca Local Aleatória,funcao5,11,0.5316
+Busca Local Aleatória,funcao5,12,0.5316
+Busca Local Aleatória,funcao5,13,0.5316
+Busca Local Aleatória,funcao5,14,0.9765
+Busca Local Aleatória,funcao5,15,2.0001
+Busca Local Aleatória,funcao5,16,1.4370
+Busca Local Aleatória,funcao5,17,0.9765
+Busca Local Aleatória,funcao5,18,0.5805
+Busca Local Aleatória,funcao5,19,0.5316
+Busca Local Aleatória,funcao5,20,0.9765
+Busca Local Aleatória,funcao5,21,1.4370
+Busca Local Aleatória,funcao5,22,0.9765
+Busca Local Aleatória,funcao5,23,0.5805
+Busca Local Aleatória,funcao5,24,1.4370
+Busca Local Aleatória,funcao5,25,1.4370
+Busca Local Aleatória,funcao5,26,0.5316
+Busca Local Aleatória,funcao5,27,1.4370
+Busca Local Aleatória,funcao5,28,1.9996
+Busca Local Aleatória,funcao5,29,0.5316
+Busca Local Aleatória,funcao5,30,0.9765
+Busca Local Aleatória,funcao5,31,0.9765
+Busca Local Aleatória,funcao5,32,0.9765
+Busca Local Aleatória,funcao5,33,0.9765
+Busca Local Aleatória,funcao5,34,0.5316
+Busca Local Aleatória,funcao5,35,2.0000
+Busca Local Aleatória,funcao5,36,1.4370
+Busca Local Aleatória,funcao5,37,0.9765
+Busca Local Aleatória,funcao5,38,1.4370
+Busca Local Aleatória,funcao5,39,0.9765
+Busca Local Aleatória,funcao5,40,0.5316
+Busca Local Aleatória,funcao5,41,0.9765
+Busca Local Aleatória,funcao5,42,1.4370
+Busca Local Aleatória,funcao5,43,0.5316
+Busca Local Aleatória,funcao5,44,0.9765
+Busca Local Aleatória,funcao5,45,0.5316
+Busca Local Aleatória,funcao5,46,0.9765
+Busca Local Aleatória,funcao5,47,0.5316
+Busca Local Aleatória,funcao5,48,0.9765
+Busca Local Aleatória,funcao5,49,0.9765
+Busca Local Aleatória,funcao5,50,0.5316
+Busca Local Aleatória,funcao5,51,1.4370
+Busca Local Aleatória,funcao5,52,0.9765
+Busca Local Aleatória,funcao5,53,0.5316
+Busca Local Aleatória,funcao5,54,0.5316
+Busca Local Aleatória,funcao5,55,0.5316
+Busca Local Aleatória,funcao5,56,0.9765
+Busca Local Aleatória,funcao5,57,0.5316
+Busca Local Aleatória,funcao5,58,0.9765
+Busca Local Aleatória,funcao5,59,2.0001
+Busca Local Aleatória,funcao5,60,1.4370
+Busca Local Aleatória,funcao5,61,0.5316
+Busca Local Aleatória,funcao5,62,0.5316
+Busca Local Aleatória,funcao5,63,0.9765
+Busca Local Aleatória,funcao5,64,0.5316
+Busca Local Aleatória,funcao5,65,1.4370
+Busca Local Aleatória,funcao5,66,2.0004
+Busca Local Aleatória,funcao5,67,1.4370
+Busca Local Aleatória,funcao5,68,0.9765
+Busca Local Aleatória,funcao5,69,1.4370
+Busca Local Aleatória,funcao5,70,0.9765
+Busca Local Aleatória,funcao5,71,0.9765
+Busca Local Aleatória,funcao5,72,1.4370
+Busca Local Aleatória,funcao5,73,0.5316
+Busca Local Aleatória,funcao5,74,1.4370
+Busca Local Aleatória,funcao5,75,0.9765
+Busca Local Aleatória,funcao5,76,0.9765
+Busca Local Aleatória,funcao5,77,0.5316
+Busca Local Aleatória,funcao5,78,1.4370
+Busca Local Aleatória,funcao5,79,0.9765
+Busca Local Aleatória,funcao5,80,0.9765
+Busca Local Aleatória,funcao5,81,1.4370
+Busca Local Aleatória,funcao5,82,0.5316
+Busca Local Aleatória,funcao5,83,0.9765
+Busca Local Aleatória,funcao5,84,2.0003
+Busca Local Aleatória,funcao5,85,0.9765
+Busca Local Aleatória,funcao5,86,0.5316
+Busca Local Aleatória,funcao5,87,0.5316
+Busca Local Aleatória,funcao5,88,0.9765
+Busca Local Aleatória,funcao5,89,0.9765
+Busca Local Aleatória,funcao5,90,0.9765
+Busca Local Aleatória,funcao5,91,0.9765
+Busca Local Aleatória,funcao5,92,0.5316
+Busca Local Aleatória,funcao5,93,0.9765
+Busca Local Aleatória,funcao5,94,1.4370
+Busca Local Aleatória,funcao5,95,0.5316
+Busca Local Aleatória,funcao5,96,1.4370
+Busca Local Aleatória,funcao5,97,1.4370
+Busca Local Aleatória,funcao5,98,0.9765
+Busca Local Aleatória,funcao5,99,2.0003
+Busca Local Aleatória,funcao5,100,0.5316
+Busca Local Aleatória,funcao6,1,4.2265
+Busca Local Aleatória,funcao6,2,4.2447
+Busca Local Aleatória,funcao6,3,6.1864
+Busca Local Aleatória,funcao6,4,6.2023
+Busca Local Aleatória,funcao6,5,6.2409
+Busca Local Aleatória,funcao6,6,6.2074
+Busca Local Aleatória,funcao6,7,6.2217
+Busca Local Aleatória,funcao6,8,5.8829
+Busca Local Aleatória,funcao6,9,6.2137
+Busca Local Aleatória,funcao6,10,6.1116
+Busca Local Aleatória,funcao6,11,4.2245
+Busca Local Aleatória,funcao6,12,4.2420
+Busca Local Aleatória,funcao6,13,4.2156
+Busca Local Aleatória,funcao6,14,6.2455
+Busca Local Aleatória,funcao6,15,6.1473
+Busca Local Aleatória,funcao6,16,6.1924
+Busca Local Aleatória,funcao6,17,6.2404
+Busca Local Aleatória,funcao6,18,6.0380
+Busca Local Aleatória,funcao6,19,4.2433
+Busca Local Aleatória,funcao6,20,6.2052
+Busca Local Aleatória,funcao6,21,4.1744
+Busca Local Aleatória,funcao6,22,6.2019
+Busca Local Aleatória,funcao6,23,6.1221
+Busca Local Aleatória,funcao6,24,6.1833
+Busca Local Aleatória,funcao6,25,6.2078
+Busca Local Aleatória,funcao6,26,6.1994
+Busca Local Aleatória,funcao6,27,4.2544
+Busca Local Aleatória,funcao6,28,6.2256
+Busca Local Aleatória,funcao6,29,4.2215
+Busca Local Aleatória,funcao6,30,6.2076
+Busca Local Aleatória,funcao6,31,6.2375
+Busca Local Aleatória,funcao6,32,6.1593
+Busca Local Aleatória,funcao6,33,6.2468
+Busca Local Aleatória,funcao6,34,4.2526
+Busca Local Aleatória,funcao6,35,6.2302
+Busca Local Aleatória,funcao6,36,6.2060
+Busca Local Aleatória,funcao6,37,6.2321
+Busca Local Aleatória,funcao6,38,6.2223
+Busca Local Aleatória,funcao6,39,6.1560
+Busca Local Aleatória,funcao6,40,6.1529
+Busca Local Aleatória,funcao6,41,6.2218
+Busca Local Aleatória,funcao6,42,6.0858
+Busca Local Aleatória,funcao6,43,4.2548
+Busca Local Aleatória,funcao6,44,6.1864
+Busca Local Aleatória,funcao6,45,6.2124
+Busca Local Aleatória,funcao6,46,4.2471
+Busca Local Aleatória,funcao6,47,6.1167
+Busca Local Aleatória,funcao6,48,6.0726
+Busca Local Aleatória,funcao6,49,6.2250
+Busca Local Aleatória,funcao6,50,6.2439
+Busca Local Aleatória,funcao6,51,6.1834
+Busca Local Aleatória,funcao6,52,4.2401
+Busca Local Aleatória,funcao6,53,4.2337
+Busca Local Aleatória,funcao6,54,6.2276
+Busca Local Aleatória,funcao6,55,6.0482
+Busca Local Aleatória,funcao6,56,6.2169
+Busca Local Aleatória,funcao6,57,6.2490
+Busca Local Aleatória,funcao6,58,6.2252
+Busca Local Aleatória,funcao6,59,6.1787
+Busca Local Aleatória,funcao6,60,6.1928
+Busca Local Aleatória,funcao6,61,4.2367
+Busca Local Aleatória,funcao6,62,6.1638
+Busca Local Aleatória,funcao6,63,4.2130
+Busca Local Aleatória,funcao6,64,6.1588
+Busca Local Aleatória,funcao6,65,6.1774
+Busca Local Aleatória,funcao6,66,6.2225
+Busca Local Aleatória,funcao6,67,6.2434
+Busca Local Aleatória,funcao6,68,6.2495
+Busca Local Aleatória,funcao6,69,2.2497
+Busca Local Aleatória,funcao6,70,6.2515
+Busca Local Aleatória,funcao6,71,6.0743
+Busca Local Aleatória,funcao6,72,6.1499
+Busca Local Aleatória,funcao6,73,6.2079
+Busca Local Aleatória,funcao6,74,6.0370
+Busca Local Aleatória,funcao6,75,6.2240
+Busca Local Aleatória,funcao6,76,6.0722
+Busca Local Aleatória,funcao6,77,4.2541
+Busca Local Aleatória,funcao6,78,4.2262
+Busca Local Aleatória,funcao6,79,6.2400
+Busca Local Aleatória,funcao6,80,6.2514
+Busca Local Aleatória,funcao6,81,6.0014
+Busca Local Aleatória,funcao6,82,4.2336
+Busca Local Aleatória,funcao6,83,6.1225
+Busca Local Aleatória,funcao6,84,6.2290
+Busca Local Aleatória,funcao6,85,6.2504
+Busca Local Aleatória,funcao6,86,6.1202
+Busca Local Aleatória,funcao6,87,6.2181
+Busca Local Aleatória,funcao6,88,6.2216
+Busca Local Aleatória,funcao6,89,6.2354
+Busca Local Aleatória,funcao6,90,4.2533
+Busca Local Aleatória,funcao6,91,6.1898
+Busca Local Aleatória,funcao6,92,6.1858
+Busca Local Aleatória,funcao6,93,6.2336
+Busca Local Aleatória,funcao6,94,2.2463
+Busca Local Aleatória,funcao6,95,6.2181
+Busca Local Aleatória,funcao6,96,4.1636
+Busca Local Aleatória,funcao6,97,6.1719
+Busca Local Aleatória,funcao6,98,4.2169
+Busca Local Aleatória,funcao6,99,6.0770
+Busca Local Aleatória,funcao6,100,6.2523
+Busca Global Aleatória,funcao1,1,5.2380
+Busca Global Aleatória,funcao1,2,3.6265
+Busca Global Aleatória,funcao1,3,2.9609
+Busca Global Aleatória,funcao1,4,29.1571
+Busca Global Aleatória,funcao1,5,0.3520
+Busca Global Aleatória,funcao1,6,2.1467
+Busca Global Aleatória,funcao1,7,7.1788
+Busca Global Aleatória,funcao1,8,3.5681
+Busca Global Aleatória,funcao1,9,10.8717
+Busca Global Aleatória,funcao1,10,18.7996
+Busca Global Aleatória,funcao1,11,0.4672
+Busca Global Aleatória,funcao1,12,35.8068
+Busca Global Aleatória,funcao1,13,30.7052
+Busca Global Aleatória,funcao1,14,9.3768
+Busca Global Aleatória,funcao1,15,0.2648
+Busca Global Aleatória,funcao1,16,0.1595
+Busca Global Aleatória,funcao1,17,10.3964
+Busca Global Aleatória,funcao1,18,8.4714
+Busca Global Aleatória,funcao1,19,6.8062
+Busca Global Aleatória,funcao1,20,9.0449
+Busca Global Aleatória,funcao1,21,13.0590
+Busca Global Aleatória,funcao1,22,1.3584
+Busca Global Aleatória,funcao1,23,26.4175
+Busca Global Aleatória,funcao1,24,8.4400
+Busca Global Aleatória,funcao1,25,38.1551
+Busca Global Aleatória,funcao1,26,19.0668
+Busca Global Aleatória,funcao1,27,6.1753
+Busca Global Aleatória,funcao1,28,0.3905
+Busca Global Aleatória,funcao1,29,1.9543
+Busca Global Aleatória,funcao1,30,2.6401
+Busca Global Aleatória,funcao1,31,1.3808
+Busca Global Aleatória,funcao1,32,4.5636
+Busca Global Aleatória,funcao1,33,7.4553
+Busca Global Aleatória,funcao1,34,3.2583
+Busca Global Aleatória,funcao1,35,6.5942
+Busca Global Aleatória,funcao1,36,1.7951
+Busca Global Aleatória,funcao1,37,9.0166
+Busca Global Aleatória,funcao1,38,7.2340
+Busca Global Aleatória,funcao1,39,1.4599
+Busca Global Aleatória,funcao1,40,6.7776
+Busca Global Aleatória,funcao1,41,39.5067
+Busca Global Aleatória,funcao1,42,3.3941
+Busca Global Aleatória,funcao1,43,0.3076
+Busca Global Aleatória,funcao1,44,3.3420
+Busca Global Aleatória,funcao1,45,8.7842
+Busca Global Aleatória,funcao1,46,27.8771
+Busca Global Aleatória,funcao1,47,2.4755
+Busca Global Aleatória,funcao1,48,10.0116
+Busca Global Aleatória,funcao1,49,15.4037
+Busca Global Aleatória,funcao1,50,10.2905
+Busca Global Aleatória,funcao1,51,7.0052
+Busca Global Aleatória,funcao1,52,0.2841
+Busca Global Aleatória,funcao1,53,2.0481
+Busca Global Aleatória,funcao1,54,4.6722
+Busca Global Aleatória,funcao1,55,3.1303
+Busca Global Aleatória,funcao1,56,7.3971
+Busca Global Aleatória,funcao1,57,0.3127
+Busca Global Aleatória,funcao1,58,0.6041
+Busca Global Aleatória,funcao1,59,4.3918
+Busca Global Aleatória,funcao1,60,10.1631
+Busca Global Aleatória,funcao1,61,25.9421
+Busca Global Aleatória,funcao1,62,3.1826
+Busca Global Aleatória,funcao1,63,11.7611
+Busca Global Aleatória,funcao1,64,5.5234
+Busca Global Aleatória,funcao1,65,7.6623
+Busca Global Aleatória,funcao1,66,22.7685
+Busca Global Aleatória,funcao1,67,0.6968
+Busca Global Aleatória,funcao1,68,2.5022
+Busca Global Aleatória,funcao1,69,15.2571
+Busca Global Aleatória,funcao1,70,2.1092
+Busca Global Aleatória,funcao1,71,20.5013
+Busca Global Aleatória,funcao1,72,5.0434
+Busca Global Aleatória,funcao1,73,3.9150
+Busca Global Aleatória,funcao1,74,0.5326
+Busca Global Aleatória,funcao1,75,4.7186
+Busca Global Aleatória,funcao1,76,5.9482
+Busca Global Aleatória,funcao1,77,6.4418
+Busca Global Aleatória,funcao1,78,1.1540
+Busca Global Aleatória,funcao1,79,6.9750
+Busca Global Aleatória,funcao1,80,24.3915
+Busca Global Aleatória,funcao1,81,0.2062
+Busca Global Aleatória,funcao1,82,4.2670
+Busca Global Aleatória,funcao1,83,1.8657
+Busca Global Aleatória,funcao1,84,12.7183
+Busca Global Aleatória,funcao1,85,10.1361
+Busca Global Aleatória,funcao1,86,1.7024
+Busca Global Aleatória,funcao1,87,7.2200
+Busca Global Aleatória,funcao1,88,3.4870
+Busca Global Aleatória,funcao1,89,11.3676
+Busca Global Aleatória,funcao1,90,0.5025
+Busca Global Aleatória,funcao1,91,0.8176
+Busca Global Aleatória,funcao1,92,1.0982
+Busca Global Aleatória,funcao1,93,6.6187
+Busca Global Aleatória,funcao1,94,0.8169
+Busca Global Aleatória,funcao1,95,9.8402
+Busca Global Aleatória,funcao1,96,6.9979
+Busca Global Aleatória,funcao1,97,9.0935
+Busca Global Aleatória,funcao1,98,2.1038
+Busca Global Aleatória,funcao1,99,15.0538
+Busca Global Aleatória,funcao1,100,10.8386
+Busca Global Aleatória,funcao2,1,1.9208
+Busca Global Aleatória,funcao2,2,2.0028
+Busca Global Aleatória,funcao2,3,2.0002
+Busca Global Aleatória,funcao2,4,1.9929
+Busca Global Aleatória,funcao2,5,1.9898
+Busca Global Aleatória,funcao2,6,1.9991
+Busca Global Aleatória,funcao2,7,1.9776
+Busca Global Aleatória,funcao2,8,1.9807
+Busca Global Aleatória,funcao2,9,1.9917
+Busca Global Aleatória,funcao2,10,1.9613
+Busca Global Aleatória,funcao2,11,2.0015
+Busca Global Aleatória,funcao2,12,1.9898
+Busca Global Aleatória,funcao2,13,1.9819
+Busca Global Aleatória,funcao2,14,1.9920
+Busca Global Aleatória,funcao2,15,2.0003
+Busca Global Aleatória,funcao2,16,1.9840
+Busca Global Aleatória,funcao2,17,1.9610
+Busca Global Aleatória,funcao2,18,2.0027
+Busca Global Aleatória,funcao2,19,1.9686
+Busca Global Aleatória,funcao2,20,1.9876
+Busca Global Aleatória,funcao2,21,1.9991
+Busca Global Aleatória,funcao2,22,1.9936
+Busca Global Aleatória,funcao2,23,1.9926
+Busca Global Aleatória,funcao2,24,1.9902
+Busca Global Aleatória,funcao2,25,1.9606
+Busca Global Aleatória,funcao2,26,1.9950
+Busca Global Aleatória,funcao2,27,1.9960
+Busca Global Aleatória,funcao2,28,1.9866
+Busca Global Aleatória,funcao2,29,1.9856
+Busca Global Aleatória,funcao2,30,1.9998
+Busca Global Aleatória,funcao2,31,1.9493
+Busca Global Aleatória,funcao2,32,2.0028
+Busca Global Aleatória,funcao2,33,1.9895
+Busca Global Aleatória,funcao2,34,1.9695
+Busca Global Aleatória,funcao2,35,1.9464
+Busca Global Aleatória,funcao2,36,1.9896
+Busca Global Aleatória,funcao2,37,1.9974
+Busca Global Aleatória,funcao2,38,1.9899
+Busca Global Aleatória,funcao2,39,1.9636
+Busca Global Aleatória,funcao2,40,1.9929
+Busca Global Aleatória,funcao2,41,1.9872
+Busca Global Aleatória,funcao2,42,1.9862
+Busca Global Aleatória,funcao2,43,1.9750
+Busca Global Aleatória,funcao2,44,1.9548
+Busca Global Aleatória,funcao2,45,1.9997
+Busca Global Aleatória,funcao2,46,1.9677
+Busca Global Aleatória,funcao2,47,1.9962
+Busca Global Aleatória,funcao2,48,1.9543
+Busca Global Aleatória,funcao2,49,1.9963
+Busca Global Aleatória,funcao2,50,1.9928
+Busca Global Aleatória,funcao2,51,1.9465
+Busca Global Aleatória,funcao2,52,1.9791
+Busca Global Aleatória,funcao2,53,1.9990
+Busca Global Aleatória,funcao2,54,1.9923
+Busca Global Aleatória,funcao2,55,1.9645
+Busca Global Aleatória,funcao2,56,1.9959
+Busca Global Aleatória,funcao2,57,1.9966
+Busca Global Aleatória,funcao2,58,1.9996
+Busca Global Aleatória,funcao2,59,1.9903
+Busca Global Aleatória,funcao2,60,1.9846
+Busca Global Aleatória,funcao2,61,1.9859
+Busca Global Aleatória,funcao2,62,1.9998
+Busca Global Aleatória,funcao2,63,1.9915
+Busca Global Aleatória,funcao2,64,1.9821
+Busca Global Aleatória,funcao2,65,1.9988
+Busca Global Aleatória,funcao2,66,2.0024
+Busca Global Aleatória,funcao2,67,2.0006
+Busca Global Aleatória,funcao2,68,1.9891
+Busca Global Aleatória,funcao2,69,1.9694
+Busca Global Aleatória,funcao2,70,1.9627
+Busca Global Aleatória,funcao2,71,2.0007
+Busca Global Aleatória,funcao2,72,1.9859
+Busca Global Aleatória,funcao2,73,1.9980
+Busca Global Aleatória,funcao2,74,1.9826
+Busca Global Aleatória,funcao2,75,1.9973
+Busca Global Aleatória,funcao2,76,1.9956
+Busca Global Aleatória,funcao2,77,1.9994
+Busca Global Aleatória,funcao2,78,1.9672
+Busca Global Aleatória,funcao2,79,1.9661
+Busca Global Aleatória,funcao2,80,2.0004
+Busca Global Aleatória,funcao2,81,1.9514
+Busca Global Aleatória,funcao2,82,2.0028
+Busca Global Aleatória,funcao2,83,1.9987
+Busca Global Aleatória,funcao2,84,1.9881
+Busca Global Aleatória,funcao2,85,1.9263
+Busca Global Aleatória,funcao2,86,1.9882
+Busca Global Aleatória,funcao2,87,1.9972
+Busca Global Aleatória,funcao2,88,1.9892
+Busca Global Aleatória,funcao2,89,1.9916
+Busca Global Aleatória,funcao2,90,1.9949
+Busca Global Aleatória,funcao2,91,1.9774
+Busca Global Aleatória,funcao2,92,1.9502
+Busca Global Aleatória,funcao2,93,1.9706
+Busca Global Aleatória,funcao2,94,2.0011
+Busca Global Aleatória,funcao2,95,1.9627
+Busca Global Aleatória,funcao2,96,1.9723
+Busca Global Aleatória,funcao2,97,1.9951
+Busca Global Aleatória,funcao2,98,1.9943
+Busca Global Aleatória,funcao2,99,2.0012
+Busca Global Aleatória,funcao2,100,1.9603
+Busca Global Aleatória,funcao3,1,0.8627
+Busca Global Aleatória,funcao3,2,2.6951
+Busca Global Aleatória,funcao3,3,1.3253
+Busca Global Aleatória,funcao3,4,0.6154
+Busca Global Aleatória,funcao3,5,0.7978
+Busca Global Aleatória,funcao3,6,0.4506
+Busca Global Aleatória,funcao3,7,0.4206
+Busca Global Aleatória,funcao3,8,1.6187
+Busca Global Aleatória,funcao3,9,0.1091
+Busca Global Aleatória,funcao3,10,0.1751
+Busca Global Aleatória,funcao3,11,2.4552
+Busca Global Aleatória,funcao3,12,0.5536
+Busca Global Aleatória,funcao3,13,0.1320
+Busca Global Aleatória,funcao3,14,1.6939
+Busca Global Aleatória,funcao3,15,1.0781
+Busca Global Aleatória,funcao3,16,1.1221
+Busca Global Aleatória,funcao3,17,1.1404
+Busca Global Aleatória,funcao3,18,1.7244
+Busca Global Aleatória,funcao3,19,0.5775
+Busca Global Aleatória,funcao3,20,1.4517
+Busca Global Aleatória,funcao3,21,0.5841
+Busca Global Aleatória,funcao3,22,1.2088
+Busca Global Aleatória,funcao3,23,0.8229
+Busca Global Aleatória,funcao3,24,0.2271
+Busca Global Aleatória,funcao3,25,1.8964
+Busca Global Aleatória,funcao3,26,0.1806
+Busca Global Aleatória,funcao3,27,1.8231
+Busca Global Aleatória,funcao3,28,2.7772
+Busca Global Aleatória,funcao3,29,2.5479
+Busca Global Aleatória,funcao3,30,0.8246
+Busca Global Aleatória,funcao3,31,2.7231
+Busca Global Aleatória,funcao3,32,2.3860
+Busca Global Aleatória,funcao3,33,0.2434
+Busca Global Aleatória,funcao3,34,0.3676
+Busca Global Aleatória,funcao3,35,0.8660
+Busca Global Aleatória,funcao3,36,1.1885
+Busca Global Aleatória,funcao3,37,2.6585
+Busca Global Aleatória,funcao3,38,0.3627
+Busca Global Aleatória,funcao3,39,0.7352
+Busca Global Aleatória,funcao3,40,1.2601
+Busca Global Aleatória,funcao3,41,0.4674
+Busca Global Aleatória,funcao3,42,1.1954
+Busca Global Aleatória,funcao3,43,2.4568
+Busca Global Aleatória,funcao3,44,0.4063
+Busca Global Aleatória,funcao3,45,0.7156
+Busca Global Aleatória,funcao3,46,0.2744
+Busca Global Aleatória,funcao3,47,1.0968
+Busca Global Aleatória,funcao3,48,0.3435
+Busca Global Aleatória,funcao3,49,1.4008
+Busca Global Aleatória,funcao3,50,1.1404
+Busca Global Aleatória,funcao3,51,2.2635
+Busca Global Aleatória,funcao3,52,0.4246
+Busca Global Aleatória,funcao3,53,0.5758
+Busca Global Aleatória,funcao3,54,1.6021
+Busca Global Aleatória,funcao3,55,0.3980
+Busca Global Aleatória,funcao3,56,0.8065
+Busca Global Aleatória,funcao3,57,1.3991
+Busca Global Aleatória,funcao3,58,2.2564
+Busca Global Aleatória,funcao3,59,0.8516
+Busca Global Aleatória,funcao3,60,0.9319
+Busca Global Aleatória,funcao3,61,1.5140
+Busca Global Aleatória,funcao3,62,0.2052
+Busca Global Aleatória,funcao3,63,1.8129
+Busca Global Aleatória,funcao3,64,1.2050
+Busca Global Aleatória,funcao3,65,0.7002
+Busca Global Aleatória,funcao3,66,1.2481
+Busca Global Aleatória,funcao3,67,2.1441
+Busca Global Aleatória,funcao3,68,1.2432
+Busca Global Aleatória,funcao3,69,0.8088
+Busca Global Aleatória,funcao3,70,0.8997
+Busca Global Aleatória,funcao3,71,1.4414
+Busca Global Aleatória,funcao3,72,0.2050
+Busca Global Aleatória,funcao3,73,0.9637
+Busca Global Aleatória,funcao3,74,0.3102
+Busca Global Aleatória,funcao3,75,1.4550
+Busca Global Aleatória,funcao3,76,1.7829
+Busca Global Aleatória,funcao3,77,0.5486
+Busca Global Aleatória,funcao3,78,1.3528
+Busca Global Aleatória,funcao3,79,1.3662
+Busca Global Aleatória,funcao3,80,0.5810
+Busca Global Aleatória,funcao3,81,2.2294
+Busca Global Aleatória,funcao3,82,1.4700
+Busca Global Aleatória,funcao3,83,1.7645
+Busca Global Aleatória,funcao3,84,2.4674
+Busca Global Aleatória,funcao3,85,2.6447
+Busca Global Aleatória,funcao3,86,0.5230
+Busca Global Aleatória,funcao3,87,1.3687
+Busca Global Aleatória,funcao3,88,1.0623
+Busca Global Aleatória,funcao3,89,1.3453
+Busca Global Aleatória,funcao3,90,0.8346
+Busca Global Aleatória,funcao3,91,0.3268
+Busca Global Aleatória,funcao3,92,0.6849
+Busca Global Aleatória,funcao3,93,1.9030
+Busca Global Aleatória,funcao3,94,2.6449
+Busca Global Aleatória,funcao3,95,2.5100
+Busca Global Aleatória,funcao3,96,1.8853
+Busca Global Aleatória,funcao3,97,2.6681
+Busca Global Aleatória,funcao3,98,0.2948
+Busca Global Aleatória,funcao3,99,0.1965
+Busca Global Aleatória,funcao3,100,1.2879
+Busca Global Aleatória,funcao4,1,1.2724
+Busca Global Aleatória,funcao4,2,2.0544
+Busca Global Aleatória,funcao4,3,2.2239
+Busca Global Aleatória,funcao4,4,1.4133
+Busca Global Aleatória,funcao4,5,1.4350
+Busca Global Aleatória,funcao4,6,0.9341
+Busca Global Aleatória,funcao4,7,1.5972
+Busca Global Aleatória,funcao4,8,1.7404
+Busca Global Aleatória,funcao4,9,1.2554
+Busca Global Aleatória,funcao4,10,0.3147
+Busca Global Aleatória,funcao4,11,2.1069
+Busca Global Aleatória,funcao4,12,1.8850
+Busca Global Aleatória,funcao4,13,1.0404
+Busca Global Aleatória,funcao4,14,2.0154
+Busca Global Aleatória,funcao4,15,0.4492
+Busca Global Aleatória,funcao4,16,0.0680
+Busca Global Aleatória,funcao4,17,0.0211
+Busca Global Aleatória,funcao4,18,1.3352
+Busca Global Aleatória,funcao4,19,2.2972
+Busca Global Aleatória,funcao4,20,1.1602
+Busca Global Aleatória,funcao4,21,1.4335
+Busca Global Aleatória,funcao4,22,1.0351
+Busca Global Aleatória,funcao4,23,1.3343
+Busca Global Aleatória,funcao4,24,1.6769
+Busca Global Aleatória,funcao4,25,1.8123
+Busca Global Aleatória,funcao4,26,2.0372
+Busca Global Aleatória,funcao4,27,1.2825
+Busca Global Aleatória,funcao4,28,2.4372
+Busca Global Aleatória,funcao4,29,1.3639
+Busca Global Aleatória,funcao4,30,0.3509
+Busca Global Aleatória,funcao4,31,0.6184
+Busca Global Aleatória,funcao4,32,1.2307
+Busca Global Aleatória,funcao4,33,2.3025
+Busca Global Aleatória,funcao4,34,0.9861
+Busca Global Aleatória,funcao4,35,1.1786
+Busca Global Aleatória,funcao4,36,1.0550
+Busca Global Aleatória,funcao4,37,0.8594
+Busca Global Aleatória,funcao4,38,0.1228
+Busca Global Aleatória,funcao4,39,2.3965
+Busca Global Aleatória,funcao4,40,2.8712
+Busca Global Aleatória,funcao4,41,1.4465
+Busca Global Aleatória,funcao4,42,2.1147
+Busca Global Aleatória,funcao4,43,2.2848
+Busca Global Aleatória,funcao4,44,1.4840
+Busca Global Aleatória,funcao4,45,3.3312
+Busca Global Aleatória,funcao4,46,1.5151
+Busca Global Aleatória,funcao4,47,1.1547
+Busca Global Aleatória,funcao4,48,0.6401
+Busca Global Aleatória,funcao4,49,1.0673
+Busca Global Aleatória,funcao4,50,1.3981
+Busca Global Aleatória,funcao4,51,0.8154
+Busca Global Aleatória,funcao4,52,1.4200
+Busca Global Aleatória,funcao4,53,1.7010
+Busca Global Aleatória,funcao4,54,2.1902
+Busca Global Aleatória,funcao4,55,2.2354
+Busca Global Aleatória,funcao4,56,1.5548
+Busca Global Aleatória,funcao4,57,1.6362
+Busca Global Aleatória,funcao4,58,2.6307
+Busca Global Aleatória,funcao4,59,0.1292
+Busca Global Aleatória,funcao4,60,0.3539
+Busca Global Aleatória,funcao4,61,0.3040
+Busca Global Aleatória,funcao4,62,1.4644
+Busca Global Aleatória,funcao4,63,0.7765
+Busca Global Aleatória,funcao4,64,0.5216
+Busca Global Aleatória,funcao4,65,0.9121
+Busca Global Aleatória,funcao4,66,3.2248
+Busca Global Aleatória,funcao4,67,1.2465
+Busca Global Aleatória,funcao4,68,2.4308
+Busca Global Aleatória,funcao4,69,0.5038
+Busca Global Aleatória,funcao4,70,0.1168
+Busca Global Aleatória,funcao4,71,0.2695
+Busca Global Aleatória,funcao4,72,0.4963
+Busca Global Aleatória,funcao4,73,2.2479
+Busca Global Aleatória,funcao4,74,1.7233
+Busca Global Aleatória,funcao4,75,1.0678
+Busca Global Aleatória,funcao4,76,1.1836
+Busca Global Aleatória,funcao4,77,1.8224
+Busca Global Aleatória,funcao4,78,0.0265
+Busca Global Aleatória,funcao4,79,0.9223
+Busca Global Aleatória,funcao4,80,1.3179
+Busca Global Aleatória,funcao4,81,0.7940
+Busca Global Aleatória,funcao4,82,1.8177
+Busca Global Aleatória,funcao4,83,1.1921
+Busca Global Aleatória,funcao4,84,1.2090
+Busca Global Aleatória,funcao4,85,0.6797
+Busca Global Aleatória,funcao4,86,2.0993
+Busca Global Aleatória,funcao4,87,0.1861
+Busca Global Aleatória,funcao4,88,1.3570
+Busca Global Aleatória,funcao4,89,2.3676
+Busca Global Aleatória,funcao4,90,1.9023
+Busca Global Aleatória,funcao4,91,1.8868
+Busca Global Aleatória,funcao4,92,1.1056
+Busca Global Aleatória,funcao4,93,1.2332
+Busca Global Aleatória,funcao4,94,2.1302
+Busca Global Aleatória,funcao4,95,1.0575
+Busca Global Aleatória,funcao4,96,1.7473
+Busca Global Aleatória,funcao4,97,1.2536
+Busca Global Aleatória,funcao4,98,1.5170
+Busca Global Aleatória,funcao4,99,1.1047
+Busca Global Aleatória,funcao4,100,1.5089
+Busca Global Aleatória,funcao5,1,1.9913
+Busca Global Aleatória,funcao5,2,1.9434
+Busca Global Aleatória,funcao5,3,1.6255
+Busca Global Aleatória,funcao5,4,1.4088
+Busca Global Aleatória,funcao5,5,1.9901
+Busca Global Aleatória,funcao5,6,1.4118
+Busca Global Aleatória,funcao5,7,1.9517
+Busca Global Aleatória,funcao5,8,1.9645
+Busca Global Aleatória,funcao5,9,1.8434
+Busca Global Aleatória,funcao5,10,1.9827
+Busca Global Aleatória,funcao5,11,1.9596
+Busca Global Aleatória,funcao5,12,1.7203
+Busca Global Aleatória,funcao5,13,1.8328
+Busca Global Aleatória,funcao5,14,1.9184
+Busca Global Aleatória,funcao5,15,1.8980
+Busca Global Aleatória,funcao5,16,1.8306
+Busca Global Aleatória,funcao5,17,1.9488
+Busca Global Aleatória,funcao5,18,1.9735
+Busca Global Aleatória,funcao5,19,1.9647
+Busca Global Aleatória,funcao5,20,1.9561
+Busca Global Aleatória,funcao5,21,1.8768
+Busca Global Aleatória,funcao5,22,1.8113
+Busca Global Aleatória,funcao5,23,1.6320
+Busca Global Aleatória,funcao5,24,1.9575
+Busca Global Aleatória,funcao5,25,1.6406
+Busca Global Aleatória,funcao5,26,1.9912
+Busca Global Aleatória,funcao5,27,1.9982
+Busca Global Aleatória,funcao5,28,1.9622
+Busca Global Aleatória,funcao5,29,1.8154
+Busca Global Aleatória,funcao5,30,1.9921
+Busca Global Aleatória,funcao5,31,1.9459
+Busca Global Aleatória,funcao5,32,1.8029
+Busca Global Aleatória,funcao5,33,1.9276
+Busca Global Aleatória,funcao5,34,1.9645
+Busca Global Aleatória,funcao5,35,1.9917
+Busca Global Aleatória,funcao5,36,1.9608
+Busca Global Aleatória,funcao5,37,1.8223
+Busca Global Aleatória,funcao5,38,1.9482
+Busca Global Aleatória,funcao5,39,1.9162
+Busca Global Aleatória,funcao5,40,1.6220
+Busca Global Aleatória,funcao5,41,1.9230
+Busca Global Aleatória,funcao5,42,1.8819
+Busca Global Aleatória,funcao5,43,1.5233
+Busca Global Aleatória,funcao5,44,1.8708
+Busca Global Aleatória,funcao5,45,1.6373
+Busca Global Aleatória,funcao5,46,1.9807
+Busca Global Aleatória,funcao5,47,1.9346
+Busca Global Aleatória,funcao5,48,1.8169
+Busca Global Aleatória,funcao5,49,1.7819
+Busca Global Aleatória,funcao5,50,1.9148
+Busca Global Aleatória,funcao5,51,1.9461
+Busca Global Aleatória,funcao5,52,1.7898
+Busca Global Aleatória,funcao5,53,1.5615
+Busca Global Aleatória,funcao5,54,1.9840
+Busca Global Aleatória,funcao5,55,1.9793
+Busca Global Aleatória,funcao5,56,1.8114
+Busca Global Aleatória,funcao5,57,1.7604
+Busca Global Aleatória,funcao5,58,1.9189
+Busca Global Aleatória,funcao5,59,1.9476
+Busca Global Aleatória,funcao5,60,1.9813
+Busca Global Aleatória,funcao5,61,1.9924
+Busca Global Aleatória,funcao5,62,1.8636
+Busca Global Aleatória,funcao5,63,1.9925
+Busca Global Aleatória,funcao5,64,1.8122
+Busca Global Aleatória,funcao5,65,1.9766
+Busca Global Aleatória,funcao5,66,1.7687
+Busca Global Aleatória,funcao5,67,1.9436
+Busca Global Aleatória,funcao5,68,1.9834
+Busca Global Aleatória,funcao5,69,1.7348
+Busca Global Aleatória,funcao5,70,1.9549
+Busca Global Aleatória,funcao5,71,1.9723
+Busca Global Aleatória,funcao5,72,1.8261
+Busca Global Aleatória,funcao5,73,1.9944
+Busca Global Aleatória,funcao5,74,1.4272
+Busca Global Aleatória,funcao5,75,1.8069
+Busca Global Aleatória,funcao5,76,1.9235
+Busca Global Aleatória,funcao5,77,1.8585
+Busca Global Aleatória,funcao5,78,1.9346
+Busca Global Aleatória,funcao5,79,1.7785
+Busca Global Aleatória,funcao5,80,1.5326
+Busca Global Aleatória,funcao5,81,1.8501
+Busca Global Aleatória,funcao5,82,1.7045
+Busca Global Aleatória,funcao5,83,1.8572
+Busca Global Aleatória,funcao5,84,1.9843
+Busca Global Aleatória,funcao5,85,1.6581
+Busca Global Aleatória,funcao5,86,1.7257
+Busca Global Aleatória,funcao5,87,1.8512
+Busca Global Aleatória,funcao5,88,1.8767
+Busca Global Aleatória,funcao5,89,1.7400
+Busca Global Aleatória,funcao5,90,1.8085
+Busca Global Aleatória,funcao5,91,1.8824
+Busca Global Aleatória,funcao5,92,1.9525
+Busca Global Aleatória,funcao5,93,1.6327
+Busca Global Aleatória,funcao5,94,1.9992
+Busca Global Aleatória,funcao5,95,1.9652
+Busca Global Aleatória,funcao5,96,1.9579
+Busca Global Aleatória,funcao5,97,1.9985
+Busca Global Aleatória,funcao5,98,1.9579
+Busca Global Aleatória,funcao5,99,1.7105
+Busca Global Aleatória,funcao5,100,1.7928
+Busca Global Aleatória,funcao6,1,6.1198
+Busca Global Aleatória,funcao6,2,6.0486
+Busca Global Aleatória,funcao6,3,6.1425
+Busca Global Aleatória,funcao6,4,6.1942
+Busca Global Aleatória,funcao6,5,5.5837
+Busca Global Aleatória,funcao6,6,5.5442
+Busca Global Aleatória,funcao6,7,6.0620
+Busca Global Aleatória,funcao6,8,5.8776
+Busca Global Aleatória,funcao6,9,5.7005
+Busca Global Aleatória,funcao6,10,6.0717
+Busca Global Aleatória,funcao6,11,6.0658
+Busca Global Aleatória,funcao6,12,5.9020
+Busca Global Aleatória,funcao6,13,6.0424
+Busca Global Aleatória,funcao6,14,6.0200
+Busca Global Aleatória,funcao6,15,5.6986
+Busca Global Aleatória,funcao6,16,6.0285
+Busca Global Aleatória,funcao6,17,6.0647
+Busca Global Aleatória,funcao6,18,5.3926
+Busca Global Aleatória,funcao6,19,6.1980
+Busca Global Aleatória,funcao6,20,6.1877
+Busca Global Aleatória,funcao6,21,5.6839
+Busca Global Aleatória,funcao6,22,6.2416
+Busca Global Aleatória,funcao6,23,5.8948
+Busca Global Aleatória,funcao6,24,5.5124
+Busca Global Aleatória,funcao6,25,5.9479
+Busca Global Aleatória,funcao6,26,5.2315
+Busca Global Aleatória,funcao6,27,6.0080
+Busca Global Aleatória,funcao6,28,6.1650
+Busca Global Aleatória,funcao6,29,5.9146
+Busca Global Aleatória,funcao6,30,5.7463
+Busca Global Aleatória,funcao6,31,5.6980
+Busca Global Aleatória,funcao6,32,5.2180
+Busca Global Aleatória,funcao6,33,5.8632
+Busca Global Aleatória,funcao6,34,5.3570
+Busca Global Aleatória,funcao6,35,5.5825
+Busca Global Aleatória,funcao6,36,5.2890
+Busca Global Aleatória,funcao6,37,5.8825
+Busca Global Aleatória,funcao6,38,5.2255
+Busca Global Aleatória,funcao6,39,5.7027
+Busca Global Aleatória,funcao6,40,6.0669
+Busca Global Aleatória,funcao6,41,5.6318
+Busca Global Aleatória,funcao6,42,5.8387
+Busca Global Aleatória,funcao6,43,5.9455
+Busca Global Aleatória,funcao6,44,6.1499
+Busca Global Aleatória,funcao6,45,5.6424
+Busca Global Aleatória,funcao6,46,6.2442
+Busca Global Aleatória,funcao6,47,5.8497
+Busca Global Aleatória,funcao6,48,6.0361
+Busca Global Aleatória,funcao6,49,6.1045
+Busca Global Aleatória,funcao6,50,6.1988
+Busca Global Aleatória,funcao6,51,6.0702
+Busca Global Aleatória,funcao6,52,6.1509
+Busca Global Aleatória,funcao6,53,5.5972
+Busca Global Aleatória,funcao6,54,5.6641
+Busca Global Aleatória,funcao6,55,5.2311
+Busca Global Aleatória,funcao6,56,5.8462
+Busca Global Aleatória,funcao6,57,6.0358
+Busca Global Aleatória,funcao6,58,6.2382
+Busca Global Aleatória,funcao6,59,5.9906
+Busca Global Aleatória,funcao6,60,5.6897
+Busca Global Aleatória,funcao6,61,6.0464
+Busca Global Aleatória,funcao6,62,5.6549
+Busca Global Aleatória,funcao6,63,5.9055
+Busca Global Aleatória,funcao6,64,5.6783
+Busca Global Aleatória,funcao6,65,6.2393
+Busca Global Aleatória,funcao6,66,6.1330
+Busca Global Aleatória,funcao6,67,5.6777
+Busca Global Aleatória,funcao6,68,6.1903
+Busca Global Aleatória,funcao6,69,6.1317
+Busca Global Aleatória,funcao6,70,6.0541
+Busca Global Aleatória,funcao6,71,5.9435
+Busca Global Aleatória,funcao6,72,6.1089
+Busca Global Aleatória,funcao6,73,5.9274
+Busca Global Aleatória,funcao6,74,5.6997
+Busca Global Aleatória,funcao6,75,6.0344
+Busca Global Aleatória,funcao6,76,5.8113
+Busca Global Aleatória,funcao6,77,6.1843
+Busca Global Aleatória,funcao6,78,6.1177
+Busca Global Aleatória,funcao6,79,6.0688
+Busca Global Aleatória,funcao6,80,5.8848
+Busca Global Aleatória,funcao6,81,4.8435
+Busca Global Aleatória,funcao6,82,5.5912
+Busca Global Aleatória,funcao6,83,5.6380
+Busca Global Aleatória,funcao6,84,5.5546
+Busca Global Aleatória,funcao6,85,5.2178
+Busca Global Aleatória,funcao6,86,6.2288
+Busca Global Aleatória,funcao6,87,5.7413
+Busca Global Aleatória,funcao6,88,5.3908
+Busca Global Aleatória,funcao6,89,5.0340
+Busca Global Aleatória,funcao6,90,5.5686
+Busca Global Aleatória,funcao6,91,5.6140
+Busca Global Aleatória,funcao6,92,5.7049
+Busca Global Aleatória,funcao6,93,5.4741
+Busca Global Aleatória,funcao6,94,5.7484
+Busca Global Aleatória,funcao6,95,6.0417
+Busca Global Aleatória,funcao6,96,5.9650
+Busca Global Aleatória,funcao6,97,6.0381
+Busca Global Aleatória,funcao6,98,5.6863
+Busca Global Aleatória,funcao6,99,5.9632
+Busca Global Aleatória,funcao6,100,5.1337
