@@ -13,12 +13,11 @@ MAX_AVALIACOES = 30000
 
 TAMANHOS_POPULACAO = [20, 50, 100, 200]
 
-SEED = 42
+SEMENTE = 42
 
 
 
 def funcao_objetivo(x):
-    
     return 10 * N + np.sum(
         x ** 2 - 10 * np.cos(np.pi * x)
     )
@@ -101,7 +100,7 @@ def mutacao_gaussiana(individuo):
 
 def algoritmo_genetico(tamanho_populacao):
 
-    inicio = time.time()
+    inicio = time.perf_counter()
 
     populacao = np.array([
         criar_individuo()
@@ -163,7 +162,7 @@ def algoritmo_genetico(tamanho_populacao):
                 historico.append(melhor_custo)
                 pontos_historico.append(avaliacoes)
 
-    tempo = time.time() - inicio
+    tempo = time.perf_counter() - inicio
 
     return (
         melhor_individuo,
@@ -177,7 +176,7 @@ def algoritmo_genetico(tamanho_populacao):
 
 def simulated_annealing():
 
-    inicio = time.time()
+    inicio = time.perf_counter()
 
     atual = criar_individuo()
     custo_atual = funcao_objetivo(atual)
@@ -236,7 +235,7 @@ def simulated_annealing():
             historico.append(melhor_custo)
             pontos_historico.append(avaliacoes)
 
-    tempo = time.time() - inicio
+    tempo = time.perf_counter() - inicio
 
     return (
         melhor,
@@ -250,7 +249,7 @@ def simulated_annealing():
 
 if __name__ == "__main__":
 
-    np.random.seed(SEED)
+    np.random.seed(SEMENTE)
 
     resultados = {}
 
@@ -262,8 +261,7 @@ if __name__ == "__main__":
             f"\nExecutando com populacao de {tamanho} individuos..."
         )
 
-      
-        np.random.seed(SEED)
+        np.random.seed(SEMENTE)
         resultado = algoritmo_genetico(tamanho)
 
         resultados[f"AG - População {tamanho}"] = resultado
@@ -273,8 +271,7 @@ if __name__ == "__main__":
 
     print("\n===== SIMULATED ANNEALING =====")
 
-   
-    np.random.seed(SEED)
+    np.random.seed(SEMENTE)
     resultado_sa = simulated_annealing()
 
     resultados["Simulated Annealing"] = resultado_sa
